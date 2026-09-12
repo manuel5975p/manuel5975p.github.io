@@ -1,0 +1,28 @@
+p {
+	color: #513215;
+	font-family: SN_normal;
+	font-size: 12px;
+}
+
+a:link {
+	color: #B56314;
+	font-family: SN_italic;
+	font-size: 12px;
+}
+
+a:hover{
+	text-decoration: underline;
+}
+
+.headline {
+	color: #513215;
+	font-family: SN_bold;
+	font-size: 16px;
+	text-align: center;
+}
+
+.subline {
+	color: #513215;
+	font-family: SN_bold;
+	font-size: 11px;
+}

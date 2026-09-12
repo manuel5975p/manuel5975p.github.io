@@ -1,0 +1,6 @@
+<preferences>
+
+	<!-- dev  -->
+	<property name="disableAllSounds" type="Boolean" value="true"/>
+		
+</preferences>

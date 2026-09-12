@@ -1,0 +1,16 @@
+<p class='headline'>Kourou
+
+
+</p>
+<p>
+<li>Der Europäische Weltraumhafen liegt an der Ostküste Südamerikas, in Französisch-Guyana. Frankreich testete hier von 1964 an Raketen. Die ersten Starts mit Ariane-1-Raketen unter europäischer Regie fanden 1979 statt. Das ehemals verschlafenen Tropennest Kourou hat sich seitdem zur High-Tech-Stadt entwickelt.
+</li>
+<li>Der Vorteil des Standortes: In Äquatornähe ist die Geschwindigkeit der Erdrotation am höchsten. Das gibt beim Start Extra-Schub und spart Treibstoff.
+</li>
+<li>Der Vorteil des Standortes: In Äquatornähe ist die Geschwindigkeit der Erdrotation am höchsten. Das gibt beim Start Extra-Schub und spart Treibstoff.
+</li>
+<li>In Kourou wird derzeit eine Startplattform für die russische Sojus-Rakete gebaut. Bis zu den ersten Starts bleibt die Ariane 5 die einzige Trägerrakete, die hier startet.
+</li>
+<li>Der Weltraumbahnhof ist der größte Arbeitgeber Französisch-Guyanas. Das mit 90.000 Quadratkilometern kleinste Land Südamerikas ist ansonsten wirtschaftlich unbedeutend. Politisch wird es von Frankreich kontrolliert.
+</li>
+</p>

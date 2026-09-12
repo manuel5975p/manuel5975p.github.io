@@ -1,0 +1,35 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Erde</title>
+	
+	<speaker lo="speaker/high/erde.mp3" hi="speaker/high/erde.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/erdeapollo.jpg" thumb="images/thumbs/erdeapollo.jpg" popup="images/popups/erdeapollo.jpg" width="640" height="480">Die Erde – fotografiert von der Apollo-11-Crew.</img>
+		<img loc="images/fullScale/tasmania.jpg" thumb="images/thumbs/tasmania.jpg" popup="images/popups/tasmania.jpg" width="540" height="405">Nahaufnahme: Tasmanien – fotografiert vom US-Satelliten Swift.</img>
+		<img loc="images/fullScale/ivan.jpg" thumb="images/thumbs/ivan.jpg" popup="images/popups/ivan.jpg" width="500" height="400">2004 fotografierte die ISS-Besatzung den Hurrikan Ivan.</img>
+		<img loc="images/fullScale/mittlererosten.jpg" thumb="images/thumbs/mittlererosten.jpg" popup="images/popups/mittlererosten.jpg" width="1024" height="1024">Dieses Bild des ESA-Satelliten Envisat zeigt den Mittleren Osten.</img>
+		<img loc="images/fullScale/mittelmeer.jpg" thumb="images/thumbs/mittelmeer.jpg" popup="images/popups/mittelmeer.jpg" width="718" height="1024">Der östliche Mittelmeer-Raum, fotografiert von Envisat. </img>
+		<img loc="images/fullScale/bahamas.jpg" thumb="images/thumbs/bahamas.jpg" popup="images/popups/bahamas.jpg" width="1280" height="1280">Die Bahamas, Kuba und der Süden Floridas (Envisat-Bild) </img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="700" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="380" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="520" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="385" width="110" height="103" loc="erdeapollo_1.jpg"/>
+	</infoScreen>
+
+</config>

@@ -1,0 +1,35 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Kourou</title>
+	
+	<speaker lo="speaker/high/kourou.mp3" hi="speaker/high/kourou.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/kourou.jpg" thumb="images/thumbs/kourou.jpg" popup="images/popups/kourou.jpg" width="1280" height="418">Luftbild: Das Raumfahrtzentrum von Kourou.</img>
+		<img loc="images/fullScale/arianekomplex.jpg" thumb="images/thumbs/arianekomplex.jpg" popup="images/popups/arianekomplex.jpg" width="612" height="427">In diesem Bereich wird die Ariane 5 montiert und gestartet.</img>
+		<img loc="images/fullScale/halle.jpg" thumb="images/thumbs/halle.jpg" popup="images/popups/halle.jpg" width="578" height="405">Eine Ariane-5-Rakete wird aus der Montagehalle geschoben.</img>
+		<img loc="images/fullScale/rollout.jpg" thumb="images/thumbs/rollout.jpg" popup="images/popups/rollout.jpg" width="667" height="1024">Rollout einer Ariane-5-Rakete.</img>
+		<img loc="images/fullScale/arianestart.jpg" thumb="images/thumbs/arianestart.jpg" popup="images/popups/arianestart.jpg" width="640" height="480">Start einer Ariane 5.</img>
+		<img loc="images/fullScale/booster.jpg" thumb="images/thumbs/booster.jpg" popup="images/popups/booster.jpg" width="651" height="449">Vor der Küste wird einer der abgeworfenen Ariane-5-Booster geborgen.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_8_l.swf" hi="videos/high/041216_sonnensystem_8_h.swf" thumb="videos/thumbs/041216_sonnensystem_8.jpg" volume="40">Start einer Ariane-5-Rakete</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="410" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="410" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="260" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="430" id="s_ornament"/>
+		<img rpc="gotoImage,this,3" x="22" y="265" width="110" height="144" loc="rollout_1.jpg"/>
+	</infoScreen>
+
+</config>

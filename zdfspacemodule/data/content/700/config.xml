@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Saturn</title>
+	
+	<speaker lo="speaker/high/saturn.mp3" hi="speaker/high/saturn.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/saturn.jpg" thumb="images/thumbs/saturn.jpg" popup="images/popups/saturn.jpg" width="400" height="400">Der Saturn. Das Bild schoss Cassini-Huygens beim Anflug.</img>
+		<img loc="images/fullScale/saturnringe.jpg" thumb="images/thumbs/saturnringe.jpg" popup="images/popups/saturnringe.jpg" width="1024" height="1024">Das Ringsystem des Saturn.</img>
+		<img loc="images/fullScale/milchig.jpg" thumb="images/thumbs/milchig.jpg" popup="images/popups/milchig.jpg" width="1020" height="1016">Die Saturn-Atmosphäre schimmert in milchigen Braun- und Beige-Tönen</img>
+		<img loc="images/fullScale/ringemimas.jpg" thumb="images/thumbs/ringemimas.jpg" popup="images/popups/ringemimas.jpg" width="595" height="595">Die Saturn-Ringe. Im Hintergrund: Der 398 Kilometer große Mond Mimas</img>
+		<img loc="images/fullScale/saturnmimas.jpg" thumb="images/thumbs/saturnmimas.jpg" popup="images/popups/saturnmimas.jpg" width="1010" height="899">Mimas über der blau schimmernden nördlichen Hemisphäre des Saturn.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="250" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="360" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="380" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="465" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="375" width="110" height="65" loc="saturn_1.jpg"/>
+	</infoScreen>
+
+</config>

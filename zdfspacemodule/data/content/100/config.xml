@@ -1,0 +1,32 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Sonne</title>
+	
+	<speaker lo="speaker/high/sonne.mp3" hi="speaker/high/sonne.mp3"/>
+	
+	<images>
+		<img loc="images/fullScale/sonnetotal.jpg" thumb="images/thumbs/sonnetotal.jpg" popup="images/popups/sonnetotal.jpg" width="1057" height="1024">Die Sonne – fotografiert von der Sonde SOHO.</img>
+		<img loc="images/fullScale/corona.jpg" thumb="images/thumbs/corona.jpg" popup="images/popups/corona.jpg" width="400" height="400">In diese „Feuerbögen“ in der Korona der Sonne würde die Erde 30mal passen.</img>
+		<img loc="images/fullScale/kometen.jpg" thumb="images/thumbs/kometen.jpg" popup="images/popups/kometen.jpg" width="399" height="389">Zwei Kometen fallen in die Sonne (rechts unten im Bild).</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_5_l.swf" hi="videos/high/041216_sonnensystem_5_h.swf" thumb="videos/thumbs/041216_sonnensystem_5.jpg" volume="0">Nahaufnahmen von der Sonnenoberfläche</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="150" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="570" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="330" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="470" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="335" width="110" height="106" loc="sonnetotal_1.jpg"/>
+	</infoScreen>
+
+</config>

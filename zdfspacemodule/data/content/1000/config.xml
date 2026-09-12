@@ -1,0 +1,31 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Pluto</title>
+	
+	<speaker lo="speaker/high/pluto.mp3" hi="speaker/high/pluto.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/plutocharon.jpg" thumb="images/thumbs/plutocharon.jpg" popup="images/popups/plutocharon.jpg" width="950" height="494">Dieses Hubble-Foto zeigt Pluto mit seinem Mond Charon.</img>
+		<img loc="images/fullScale/plutooberfl.jpg" thumb="images/thumbs/plutooberfl.jpg" popup="images/popups/plutooberfl.jpg" width="865" height="600">Die Oberfläche des Pluto. Dieses Bild schoss eine ESA-Kamera an Bord von Hubble.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="360" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="370" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="435" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="550" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="440" width="110" height="86" loc="plutooberfl_1.jpg"/>
+	</infoScreen>
+
+</config>

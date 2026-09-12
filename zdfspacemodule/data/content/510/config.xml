@@ -1,0 +1,31 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Phobos</title>
+	
+	<speaker lo="speaker/high/phobos.mp3" hi="speaker/high/phobos.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/phobos_esa.jpg" thumb="images/thumbs/phobos_esa.jpg" popup="images/popups/phobos_esa.jpg" width="500" height="400">Mars-Express-Bild des Mondes Phobos</img>
+		<img loc="images/fullScale/stickney.jpg" thumb="images/thumbs/stickney.jpg" popup="images/popups/stickney.jpg" width="500" height="400">Der Stickney-Krater ist zehn Kilometer breit.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="250" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="290" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="310" loc="text1.txt"/>
+		<html x="140" y="205" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="325" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="210" width="110" height="86" loc="phobos_esa_1.jpg"/>
+	</infoScreen>
+
+</config>

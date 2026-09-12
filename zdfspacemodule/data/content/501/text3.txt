@@ -1,0 +1,22 @@
+<p class='headline'>Spirit und Opportunity
+
+
+</p>
+<p>
+<li>Der am  11. Juni 2003 mit einer Delta-II-Rakete gestartete Mars Exploration Rover Spirit landete am 4. Januar 2004 im Gusev-Krater südlich des Mars-Äquators. 
+</li>
+<li>Der am 8. Juli 2003 gestartete Rover Opportunity landete am 25. Januar 2004 in der Meridiani-Ebene.
+</li>
+<li>Beide Rover sind noch immer aktiv, obwohl sie nach den ursprünglichen Plänen nur bis Frühling 2004 überleben sollten. Bis Dezember 2004 legte Spirit über 3,8 Kilometer zurück.
+</li>
+<li>Die Rover wiegen 180 Kilogramm und haben eine "Kopfhöhe" von 1,5 Metern. Die Höchstgeschwindigkeit beträgt 5 Zentimeter in der Sekunde. 
+</li>
+<li>Sie sind mit kleinen Geologie-Werkstätten ausgestattet. Dazu gehören auch das Mössbauer-Spektrometer MIMOS II und ein Röntgen-Spektrometer. Beide Geräte wurden in Deutschland entwickelt. Sie untersuchen vor allem die Bodenbeschaffenheit und spüren Mineralien auf.
+</li>
+<li>Beide Rover haben eindeutige Hinweise auf die frühere Existenz von Wasser auf dem Mars gefunden. Spirit entdeckte zum Beispiel im Dezember 2004 Goethit, Opportunity fand schon davor Jarosit. Beide Minerale bilden sich nur zusammen mit Wasser.
+</li>
+<li>Die NASA hat 685 Millionen Euro in die Rover-Missionen gesteckt.
+</li>
+<li>Die Behörde plant, schon 2008 mit weiteren Robotern auf dem Mars zu landen.
+</li>
+</p>

@@ -1,0 +1,16 @@
+<p class='headline'>Pathfinder
+
+
+</p>
+<p>
+<li>Die 870-Kilo-Sonde wurde 1996 von einer Delta-Rakete ins All gebracht.
+</li>
+<li>Pathfinder landete am 4. Juli 1997 in der Region Ares Vallis auf dem Mars. Wärend die Muttersonde an Ort und Stelle blieb, setzte sich der mitgebrachte kleine Rover Sojourner (neun Kilogramm) in Bewegung.
+</li>
+<li>Zweieinhalb Monate lang schossen Pathfinder und Sojourner über 16.500 Fotos und analysierte Boden, Gestein und Atmosphäre. 
+</li>
+<li>Sojourner legte etwa 500 Meter zurück und erreichte eine Spitzengeschwindigkeit von einem Zentimeter in der Sekunde. 
+</li>
+<li>Schon vor Pathfinder gab es viele Sonden, die den Roten Planeten erkundeten. Die erste war Mariner 2 (1965). Weitere Mariner-Sonden, aber auch sowjetische Sonden folgten. 1976 landeten die beiden amerikanischen Viking-Sonden auf der Oberfläche und sendete bis 1980/82 Daten.
+</li>
+</p>

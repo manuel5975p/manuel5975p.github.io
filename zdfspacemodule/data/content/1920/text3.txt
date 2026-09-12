@@ -1,0 +1,39 @@
+<p class='headline'>Kometen & ESA-Sonde Rosetta
+
+
+</p>
+<p class='subline'>
+Kometen
+
+</p>
+<p>
+<li>Kometen bestehen vor allem aus Gestein und Staub - durchsetzt mit gefrorenem Ammoniak, Methan und Wasser.
+</li>
+<li>Sie sind meistens sehr klein. Ihr Durchmesser beträgt zwischen vier und etwa 50  Kilometer. Sichtbar sind sie wegen der großen Koma. Das ist eine Hülle aus herausgerissenen Teilchen, die den Kometen  Planeten-groß erscheinen lässt.
+</li>
+<li>Sie bewegen sich in der Regel in langen elliptischen Bahnen um die Sonne. Halley braucht für einen Umlauf  76 Jahre, andere Kometen wie Encke nur etwa drei, wieder andere brauchen Millionen von Jahren.
+</li>
+<li>Es gibt Milliarden von Kometen. Die meisten sehen wir aber nicht, da sie sich in der Ortschen Wolke - weit außerhalb des Sonnensystems aufhalten.
+</li>
+<li>In der Nähe unseres Sterns sorgen Strahlungsdruck und Sonnenwind dafür, dass Gase und Staub frei werden und - von der Sonne weg deutend - einen langen Schweif bilden.
+</li>
+<li>1986 war der Komet Halley Ziel einer kleinen Armada von Sonden. Dazu gehörten  ICE (USA) , die sowjetischen WEGA-Sonden , zwei japanische Sonden und Giotto (ESA).
+</li>
+<li>Im Sommer 2005 soll die Ende 2004 gestartete NASA-Sonde Deep Impact den Kometen Tempel 1 passieren und den 370 Kilo schweren "Impactor" abwerfen. Dieser soll mit dem Kometen kollidieren und einen Krater reißen, dessen Größe die NASA mit "bis zu 14 Stockwerke" angibt. Sonde und "Impactor" sollen Fotos und Daten über das Ereignis und die Zusammensetzung des Kometen zur Erde funken.
+</li>
+</p>
+<p class='subline'>
+
+Rosetta
+
+</p>
+<p>
+<li>Die ESA-Sonde Rosetta soll den Kometen Tschurjumow-Gerasimenko im Jahr 2014 erreichen und dort das Landegerät Philae absetzen. Es werden spektakuläre Fotos und viele neue Daten über die Zusammensetzung des Kometen erwartet. Rosetta wird auch die Entstehung des Schweifs beobachten.
+</li>
+<li>Rosetta wiegt rund drei Tonnen und misst zwölf Kubikmeter. Die Sonde hat elf Instrumente an Bord. Philae trägt zehn Messwerkzeuge mit sich. 
+</li>
+<li>Für den Strom sorgen zwei Sonnensegel mit einer Rekordspannweite von 32 Metern. 
+</li>
+<li>Die Sonde ist nach dem 196 vor Christus geschaffenen Rosetta-Stein benannt worden. Mit dessen Hilfe gelang es Champollion 1822 die ägyptischen Hieroglyphen zu entschlüsseln. 
+</li>
+</p>

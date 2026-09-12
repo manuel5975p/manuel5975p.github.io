@@ -1,0 +1,32 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Merkur</title>
+	
+	<speaker lo="speaker/high/merkur.mp3" hi="speaker/high/merkur.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/merkur.jpg" thumb="images/thumbs/merkur.jpg" popup="images/popups/merkur.jpg" width="546" height="1024">Der Planet Merkur. Mariner 10 schoss das Bild beim Anflug.</img>
+		<img loc="images/fullScale/merkurpol.jpg" thumb="images/thumbs/merkurpol.jpg" popup="images/popups/merkurpol.jpg" width="356" height="311">Der mit Kratern übersäte Südpol des Merkur.</img>
+		<img loc="images/fullScale/kraterlandschaft.jpg" thumb="images/thumbs/kraterlandschaft.jpg" popup="images/popups/kraterlandschaft.jpg" width="356" height="311">Kraterlandschaft – fotografiert von Mariner 10.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="440" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="280" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="520" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="285" width="110" height="215" loc="merkur_1.jpg"/>
+	</infoScreen>
+
+</config>

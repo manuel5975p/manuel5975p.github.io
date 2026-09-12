@@ -1,0 +1,20 @@
+<loader>
+	<interface>
+		<file name="iface" filetype="swf" path="data/general/app/" size="982333" targetMC="iface" depth="51"/> <!-- data/general/app/iface.swf -->
+		<file name="config" filetype="xml" path="config/" size="150" targetMC="config" depth="52"/> <!-- config/config.xml -->
+		<file name="engine" filetype="xml" path="config/" size="188" targetMC="engineConfig" depth="53"/> <!-- config/engine.xml -->
+		<file name="menu" filetype="xml" path="data/content/" size="3628" targetMC="menu" depth="54"/> <!-- data/content/menu.xml -->
+		<file name="solarSystem" filetype="xml" path="data/content/" size="11263" targetMC="solarSystemData" depth="55"/> <!-- data/content/solarSystem.xml -->
+		<file name="content" filetype="css" path="data/content/" size="373" targetMC="content" depth="56"/> <!-- data/content/content.css -->
+		<file name="engineLibrary" filetype="swf" path="data/general/app/" size="2312595" targetMC="engineLibrary" depth="30"/> <!-- data/general/app/engine.swf -->
+		<file name="engine" filetype="swf" path="data/general/app/" size="109213" targetMC="engine" depth="50"/> <!-- data/general/app/engine.swf -->
+		<file name="engineHD" filetype="swf" path="data/general/app/" size="9386" targetMC="engineHD" depth="31"/> <!-- data/general/app/engineHD.swf -->
+		<file name="videoHook" filetype="swf" path="data/general/app/" size="6289" targetMC="videoHook" depth="32"/> <!-- data/general/app/videoHook.swf: HTML video overlay hook (monitor + projector) -->
+		<file name="soundHook" filetype="swf" path="data/general/app/" size="4045" targetMC="soundHook" depth="33"/> <!-- data/general/app/soundHook.swf: faded ship sound transitions -->
+		<file name="start" filetype="swf" path="data/general/audio/" size="62883" targetMC="startSFX" depth="145"/>
+		<file name="frameDropSound" filetype="swf" path="data/general/app/" size="505394" targetMC="frameDropper" depth="146"/>
+		<file name="help" filetype="swf" path="data/general/app/" size="223573" targetMC="__help" depth="147"/>
+		<file name="frameBorder" filetype="swf" path="data/general/app/" size="21849" targetMC="genNavBorder" depth="13000"/>
+		<file name="fader" filetype="swf" path="data/general/app/" size="3118" targetMC="mainFader" depth="50000"/>
+	</interface>
+</loader>

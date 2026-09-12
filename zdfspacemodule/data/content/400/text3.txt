@@ -1,0 +1,52 @@
+<p class='headline'>Erde
+
+
+</p>
+<p>
+<li>Durchmesser: 12.756 Kilometer 
+</li>
+<li>Der zum Teil flüssige, etwa 6200 Grad heiße Eisen-Nickel-Kern hat einen Durchmesser von etwa 2500 Kilometern. Umgeben wird er von einem Mantel und einer etwa 40 Kilometer dicken steinigen Kruste.
+</li>
+<li>Die Erde umläuft die Sonne in 365,25 Tagen (etwa ein Jahr). Wegen der ...,25 gibt es alle vier Jahre ein Schaltjahr.
+</li>
+<li>Eine Drehung der Erde dauert einen Tag. Die Jahreszeiten gibt es wegen der um 23 Grad geneigten Rotationsachse. Auf die verschiedenen Regionen scheint die Sonne deshalb während ihrer Umrundung unterschiedlich stark ein.
+</li>
+<li>Mittlere Entfernung zur Sonne: 149,598 Millionen Kilometer (entspricht einer "astronomischen Einheit"). Anfang Januar beträgt der Abstand 147 Millionen Kilometer, Anfang Juli 152 Millionen Kilometer.
+</li>
+<li>70 Prozent der Erdoberfläche sind von Wasser bedeckt. 
+</li>
+<li>Die etwa 500 km dicke Atmosphäre besteht zu 78 Prozent aus Stickstoff, zu 21 Prozent aus Sauerstoff und zu einem Prozent aus anderen Gasen wie Kohlendioxid, Neon oder Ozon. 
+</li>
+<li>Die Oberfläche unterteilt sich in einzelne Platten, die ständig in Bewegung sind. Die Kontinente driften. Das führt zu Erdbeben und Vulkanausbrüchen an den Plattengrenzen.
+</li>
+<li>Die Temperatur auf der Oberfläche variiert zwischen - 88°C und 58°C.  
+</li>
+<li>Die Wechselwirkungen zwischen dem Eisenkern und der Rotation erzeugen ein Magnetfeld. Dieses schützt die Oberfläche vor einem Strom geladener Teilchen, die von der Sonne kommen (Sonnenwind).
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Der Raumhafen <a href="asfunction:gotoContent,this,401">Cape Canaveral
+</a> 
+</li>
+<li>Der Raumhafen <a href="asfunction:gotoContent,this,402">Kourou
+</a> 
+</li>
+<li>Das Weltraumzentrum <a href="asfunction:gotoContent,this,403">Baikonur
+</a> 
+</li>
+<li>Die Internationale Raumstation <a href="asfunction:gotoContent,this,404">ISS
+</a> 
+</li>
+<li>Die Sonde <a href="asfunction:gotoContent,this,405">Sputnik
+</a> 
+</li>
+<li>Die <a href="asfunction:gotoContent,this,411">Mondlandung
+</a> 
+</li>
+</p>

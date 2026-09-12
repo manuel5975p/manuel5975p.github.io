@@ -1,0 +1,34 @@
+<p class='headline'>Jupiter
+
+
+</p>
+<p>
+<li>Der größte Planet im Sonnensystem hat einen Durchmesser von 143.000 Kilometern (etwa elfmal größer als die Erde).
+</li>
+<li>Die stürmische Atmosphäre (bis zu 500 Stundenkilometer) besteht vor allem aus Wasserstoff und Helium und - in geringen Mengen auch aus Methan, Ammoniak, Wasserdampf und anderen Gasen. Wahrscheinlich befindet sich auf der Oberfläche eine ausgedehnte Schicht aus flüssigem Wasserstoff. Im Inneren wird ein Kern aus Gestein und Eisen vermutet.
+</li>
+<li>Ein Jupiter-Tag dauert neun Stunden und 50 Minuten. Das ist die kürzeste Rotationsperiode im Sonnensystem.
+</li>
+<li>Jupiter umläuft die Sonne in 11,86 Jahren.
+</li>
+<li>Jupiter ist rund 778 Millionen Kilometer von der Sonne entfernt.
+</li>
+<li>Temperatur auf der Oberfläche: minus 150 Grad
+</li>
+<li>Jupiter strahlt mehr Energie ab als er von der Sonne empfängt. Deshalb muss er eine eigene Energiequelle haben.
+</li>
+<li>Der Planet hat 63 bekannte Monde (meist eingefangene Asteroiden) und ein kaum sichtbares System aus drei Ringen.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die <a href="asfunction:gotoContent,this,601">Voyager-2</a>-Mission
+</li>
+<li>Die Sonde <a href="asfunction:gotoContent,this,602">Galileo</a>
+</li>
+</p>

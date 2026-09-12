@@ -1,0 +1,97 @@
+<menu>
+	<!-- contentID of topLevelNodes has to be < 0 (no content sites for the topLevelNodes) -->
+	<node name="SONNE" section="3" contentID="100" availability="1111">
+	
+		<content name="ERUPTION" contentID="102" availability="1111"/>
+		
+	</node>
+	
+	<node name="PLANETEN" section="4" contentID="-2">
+	
+		<content name="MERKUR" contentID="200" availability="1110"/>
+		
+		<content name="VENUS" contentID="300" availability="1111"/>
+		
+		<content name="ERDE" contentID="400" availability="1110">
+			<subcontent name="MOND" contentID="410" availability="1110"/>
+		</content>
+
+		<content name="MARS" contentID="500" availability="1110">
+			<subcontent name="PHOBOS" contentID="510" availability="1110"/>
+			<subcontent name="DEIMOS" contentID="520" availability="1110"/>
+		</content>
+		
+		<content name="JUPITER" contentID="600" availability="1110">
+			<subcontent name="IO" contentID="610" availability="1110"/>
+			<subcontent name="EUROPA" contentID="620" availability="1110"/>
+			<subcontent name="GANYMED" contentID="630" availability="1110"/>
+			<subcontent name="KALLISTO" contentID="640" availability="1110"/>
+		</content>
+		
+		<content name="SATURN" contentID="700" availability="1110">
+			<subcontent name="TITAN" contentID="710" availability="1111"/>
+		</content>
+		
+		<content name="URANUS" contentID="800" availability="1110"/>
+		
+		<content name="NEPTUN" contentID="900" availability="1110"/>
+		
+		<content name="PLUTO" contentID="1000" availability="1110">
+			<subcontent name="CHARON" contentID="1010" availability="1100"/>
+		</content>
+		
+	</node>
+
+	<node name="OBJEKTE" section="2" contentID="-3">
+		<content name="KOMET" contentID="1920" availability="1111"/>
+		<content name="ASTEROID" contentID="1910" availability="1110"/>
+	</node>
+		
+	<node name="MISSIONEN" section="1" contentID="-4">
+	
+		<content name="SONNE" contentID="-100">
+			<subcontent name="SOHO" contentID="101" availability="1110"/>
+		</content>
+		
+		<content name="MERKUR" contentID="-210">
+			<subcontent name="MARINER 10" contentID="201" availability="1110"/>
+		</content>
+		
+		<content name="VENUS" contentID="-300">
+			<subcontent name="MAGELLAN" contentID="301" availability="1110"/>
+			<subcontent name="V. EXPRESS" contentID="302" availability="1110"/>	
+		</content>
+		
+		<content name="ERDE" contentID="-400">
+			<subcontent name="CAPE CANAV." contentID="401" availability="1111"/>
+			<subcontent name="KOUROU" contentID="402" availability="1111"/>
+			<subcontent name="BAIKONUR" contentID="403" availability="1111"/>
+			<subcontent name="ISS" contentID="404" availability="1111"/>
+			<subcontent name="SPUTNIK" contentID="405" availability="1110"/>
+			<subcontent name="MONDLAND." contentID="411" availability="1111"/>
+		</content>
+
+		<content name="MARS" contentID="-500">
+			<subcontent name="ROVER" contentID="501" availability="1111"/>
+			<subcontent name="PATHFINDER" contentID="502" availability="1110"/>
+			<subcontent name="M. EXPRESS" contentID="503" availability="1110"/>
+		</content>
+		
+		<content name="JUPITER" contentID="-600">
+			<subcontent name="VOYAGER 2" contentID="601" availability="1111"/>
+			<subcontent name="GALILEO" contentID="602" availability="1111"/>
+		</content>
+		
+		<content name="SATURN" contentID="-700">
+			<subcontent name="CASSINI-H." contentID="720" availability="1111"/>
+		</content>
+		
+	</node>
+	
+
+	<node name="DOKUMENTE" section="5" contentID="-5">
+		<!--content name="ASTEROIDS" contentID="17" availability="1000"/-->
+		<content name="LOGBUCH" contentID="10000" availability="1000"/>
+	</node>
+
+</menu>

@@ -1,0 +1,18 @@
+<p class='headline'>SOHO
+
+
+</p>
+<p>
+<li>Die Sonde ist am 2.12.1995 in Cape Canaveral von einer Atlas-Centaur-Rakete ins All gebracht worden.
+</li>
+<li>SOHO (Solar and Heliospheric Observatory) hat einen Durchmesser von 4,3 Metern und wiegt 1864 Kilo. Seine Sonnensegel haben eine Spannweite von 9,5 Metern.
+</li>
+<li>Die Sonde hat zwölf wissenschaftliche Instrumente an Bord. Damit werden die Atmosphäre, die Seismologie und die Sonnenwinde untersucht. 
+</li>
+<li>SOHO gilt als die bisher erfolgreichste Sonnen-Sonde. Noch nie zuvor konnten so viele Daten über die Sonne gesammelt werden. SOHO dient auch als ein bewährtes Frühwarnsystem für Sonnenstürme. Außerdem hat die Sonde über 500 Kometen entdeckt. 
+</li>
+<li>SOHO ist eine europäisch-amerikanische Kooperation, wobei Europa neun der zwölf Instrumente stellt. Federführend ist die ESA.
+</li>
+<li>1998 sollte die Mission enden. In diesem Jahr verloren ESA und NASA auch den Kontakt zur Sonde. Er konnte aber vier Monate später wieder hergestellt werden. Seitdem funktioniert die Sonde ohne Probleme.
+</li>
+</p>

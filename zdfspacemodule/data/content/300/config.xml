@@ -1,0 +1,32 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Venus</title>
+	
+	<speaker lo="speaker/high/venus.mp3" hi="speaker/high/venus.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/venus1979.jpg" thumb="images/thumbs/venus1979.jpg" popup="images/popups/venus1979.jpg" width="500" height="400">Die Venus – fotografiert von der Pioneer-Sonde.</img>
+		<img loc="images/fullScale/transit.jpg" thumb="images/thumbs/transit.jpg" popup="images/popups/transit.jpg" width="500" height="400">2004 zog der Planet vor der Sonne vorbei. Der NASA-Satellit Trace schoss dieses Bild.</img>
+		<img loc="images/fullScale/caldera.jpg" thumb="images/thumbs/caldera.jpg" popup="images/popups/caldera.jpg" width="640" height="480">Ein erloschener Krater im Hochland Ishtar Terra (Magellan-Bild).</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_14_l.swf" hi="videos/high/041216_sonnensystem_14_h.swf" thumb="videos/thumbs/041216_sonnensystem_14.jpg" volume="0">Flug über die Venus-Oberfläche (Simulation)</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="660" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="340" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="460" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="345" width="110" height="86" loc="venus1979_1.jpg"/>
+	</infoScreen>
+
+</config>

@@ -1,0 +1,22 @@
+<p class='headline'>Mars Express
+
+
+</p>
+<p>
+<li>Mars Express ist am 2. Juni 2003 mit einer Sojus/Fregat-Rakete auf den Weg gebracht worden. Die Sonde erreichte den Mars Weihnachten 2003. Sie soll mindestens ein Mars-Jahr (687 Tage) im Orbit bleiben.
+</li>
+<li>Die Sonde wiegt 1120 Kilogramm
+</li>
+<li>Mars Express entdeckte im Frühjahr 2004 das Gas Methan und Wasserdampf in der Atmosphäre. Forscher sehen das als Indiz für Leben, weil Methan auf der Erde von Mikroben produziert wird. Das Gas hat eine Überlebenszeit von nur 350 Jahre.
+</li>
+<li>Spektakuläre Bilder liefert die in Berlin gebaute Kamera HRSC (High Resolution Stereo Colour Imager). Die Stereo-Kamera schießt räumliche Fotos. Auf diese Weise können 3-D-Landschaften modelliert werden.
+</li>
+<li>Das in Italien gebaute Spezial-Radar-Gerät Marsis kann bis zu vier Kilometer tief in den Mars-Boden hineinsehen. Es soll unterirdische Wassereisvorkommen suchen. Wegen technischer Schwierigkeiten konnte Marsis aber noch nicht aktiviert werden.
+</li>
+<li>Die Mission kostet 320 Millionen Euro.
+</li>
+<li>Mars Express ist nicht die einzige aktive Sonde im Mars-Orbit. Die US-Sonde Mars Odyssey kam Anfang 2001 am Planeten an und soll ihn noch bis September 2006 umkreisen. Sie entdeckte 2002 Wassereis unter der Oberfläche.
+</li>
+<li>Auch die 1997 eingetroffene US-Sonde Global Surveyor umkreist noch den Planeten, obwohl ihre Mission 2001 enden sollte.
+</li>
+</p>

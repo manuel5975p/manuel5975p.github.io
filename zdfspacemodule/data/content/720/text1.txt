@@ -1,0 +1,10 @@
+<p class='headline'>Cassini-Huygens
+</p>
+<p>
+
+
+Im Sommer 2004 ist die Doppelsonde Cassini-Huygens in die <a href="asfunction:gotoContent,this,700">Saturn</a>-Umlaufbahn eingeschwenkt. Das war das ganz schön heikel. Die Sonde musste durch eine Lücke im Ringsystem schlüpfen. Zum Glück gab es dabei keine Zusammenstöße mit Partikeln und Staubteilen. Die Sonde ist heil geblieben und versorgt die Forscher von ESA und NASA seitdem mit vielen wichtigen Daten und spektakulären Fotos. Noch nie zuvor ist eine Sonde dem Saturn und seinen Monden so nahe gekommen. Auch die berühmten Voyager-Sonden aus den 80er Jahren haben das nicht geschafft.
+Wir haben übrigens Glück, dass unser Raumschiff über außerirdische Technologie verfügt. Sonst wären wir ähnlich lange unterwegs gewesen wie Cassini-Huygens.
+Sieben Jahre hat sie gebraucht, um hierher zu kommen. Auf der Reise hat sie mehrmals Schwung geholt, indem sie am Kraftfeld von Erde und Venus vorbeigeflogen ist. 
+Cassini-Huygens ist die größte interplanetare Sonde überhaupt - und dabei multinational im besten Sinne: Den Orbiter Cassini haben die USA zusammen mit Italien gebaut. Die abtrennbare <a href="asfunction:gotoContent,this,710">Titan</a>-Landesonde Huygens war eine rein europäische Produktion. Bei so viel moderner Technik könnte ich fast etwas neidisch werden.
+</p>

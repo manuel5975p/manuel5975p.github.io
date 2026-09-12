@@ -1,0 +1,18 @@
+<p class='headline'>Mariner 10
+
+
+</p>
+<p>
+<li>Die Sonde wurde am 3. November 1973 von einer Atlas-Centaur-Rakete ins All gebracht.
+</li>
+<li>Sie hatte einen Durchmesser von 1,3 Metern und zwei Solarpaddel mit einer Fläche von 5,5 Quadratmetern. An Bord waren sieben wissenschaftliche Instrumente und zwei TV-Kameras.
+</li>
+<li>Die Sonde passierte im Februar 1974 die Venus und schickte Daten und Fotos zur Erde.
+</li>
+<li>Mariner 10 erreichte den Merkur im März 1974. Ziel der Mission war die Untersuchung von Oberfläche, Zusammensetzung und einer möglichen Atmosphäre von Merkur. Die Sonde erfasste etwa 40 Prozent der Oberfläche.
+</li>
+<li>Der Kontakt zur Sonde wurde im März 1975 nach drei Merkur-Vorbeiflügen beendet. 
+</li>
+<li>Mit der im August 2004 gestarteten Messenger-Sonde gibt es nach langer Zeit wieder eine Merkur-Mission. Die Sonde soll 2011 ankommen und den Planeten etwa ein Jahr lang umkreisen. 
+</li>
+</p>

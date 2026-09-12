@@ -1,0 +1,18 @@
+<p class='headline'>Voyager 2
+
+
+</p>
+<p>
+<li>Die 722 Kilogramm schwere NASA-Sonde Voyager 2 wurde im August 1977 von einer Atlas-Centaur-Rakete ins All gebracht.
+</li>
+<li>Die wichtigste Entdeckung: Ein wahrscheinlicher Ozean unter der Oberfläche des Jupiter-Mondes Europa.
+</li>
+<li>Die Voyager-2-Mission war nur möglich, weil Anfang der 80er Jahre die äußeren Planeten weitgehend in einer Reihe standen. Das passiert nur etwa alle 200 Jahre und verkürzt die Reisezeiten beträchtlich.
+</li>
+<li>Die ebenfalls 1977 gestartete Schwestersonde Voyager 1 kam Jupiter im März 1979 deutlich näher als Voyager 2 und sammelte wertvolle Daten. Außerdem entdeckte sie die Vulkane auf Io und die Jupiterringe. Sie flog danach zum Saturn weiter und verließ das Sonnensystem.
+</li>
+<li>Die beiden Sonden sind inzwischen weit außerhalb der Planetenbahnen und haben noch genug Energie, um bis 2020 Daten zu senden.
+</li>
+<li>Die Voyager-Sonden waren nicht die ersten Besucher bei Jupiter und Saturn. Pioneer 10 überflog  1973 als erste Sonde den Jupiter und verließ 1983 das Sonnensystem. Andere Sonden waren Pioneer 11, die Jupiter 1974 und Saturn 1979 passierte. Die Sonnen-Sonde Ulysses besuchte Jupiter 1991 und 2004.
+</li>
+</p>

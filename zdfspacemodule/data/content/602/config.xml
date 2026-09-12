@@ -1,0 +1,32 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Galileo</title>
+	
+	<speaker lo="speaker/high/galileo.mp3" hi="speaker/high/galileo.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/galileoshuttle.jpg" thumb="images/thumbs/galileoshuttle.jpg" popup="images/popups/galileoshuttle.jpg" width="640" height="480">Das Shuttle Atlantis bringt Galileo im Erdorbit auf den Weg.</img>
+		<img loc="images/fullScale/galileo_descent.jpg" thumb="images/thumbs/galileo_descent.jpg" popup="images/popups/galileo_descent.jpg" width="500" height="394">Grafik: Galileo schickt eine Kapsel in die Atmosphäre des Jupiter.</img>
+		<img loc="images/fullScale/galileoio.jpg" thumb="images/thumbs/galileoio.jpg" popup="images/popups/galileoio.jpg" width="500" height="400">Grafik: Die Sonde Galileo über dem Mond Io.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_12_l.swf" hi="videos/high/041216_sonnensystem_12_h.swf" thumb="videos/thumbs/041216_sonnensystem_12.jpg">Galileo passiert den Mond Ganymed</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="430" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="440" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="350" loc="text1.txt"/>
+		<html x="140" y="340" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="465" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="345" width="107" height="104" loc="galileoshuttle_1.jpg"/>
+	</infoScreen>
+
+</config>

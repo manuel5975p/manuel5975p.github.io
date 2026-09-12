@@ -1,0 +1,33 @@
+<p class='headline'>Asteroid
+
+
+</p>
+<p class='subline'>
+Asteroiden
+
+</p>
+<p>
+<li>Asteroiden sind 4,6 Milliarden Jahre alte felsige Überreste aus der Zeit, in der das Sonnensystem entstanden ist.
+</li>
+<li>Im Asteroiden-Gürtel zwischen Mars und Jupiter gibt es wahrscheinlich Hunderttausende von Asteroiden. Etwa 20.000 von ihnen sind katalogisiert.
+</li>
+<li>Manche Asteroiden sind weniger als einen Kilometer groß. Andere sind deutlich größer. Ceres zum Beispiel hat einen Durchmesser von 940 Kilometern.
+</li>
+<li>Der Gürtel ist zwischen 100 und 300 Millionen Kilometern dick.
+</li>
+<li>"Asteroid" ist griechisch und bedeutet "sternenähnlich". Der Astronom William Herschel hat den Begriff 1802 zum ersten Mal benutzt. Geläufig ist auch die Bezeichnung Planetoid oder Kleiner Planet, was genau genommen korrekter wäre.
+</li>
+</p>
+<p class='subline'>
+
+Missionen zu den Asteroiden
+
+</p>
+<p>
+<li>Die Jupiter-Sonde <a href="asfunction:gotoContent,this,602">Galileo</a> besuchte als erste Sonde überhaupt einen Asteroiden. 1991 flog sie an Gaspra, 1993 an Ida vorbei. Die amerikanische Experimentier-Sonde Deep Space 1 passierte 1999 den Asteroiden Braille.
+</li>
+<li>Die 1996 gestartete US-Sonde NEAR Shoemaker passierte 1997 den Asteroiden Mathilde und erreichte im Februar 2000 den Asteroiden Eros. Nachdem die 805-Kilo-Sonde ein Jahr lang um Eros gekreist war, landete sie auf der Oberfläche. Wider Erwarten überlebte sie die Landung und schickte noch zwei Wochen lang Daten und Fotos zur Erde.
+</li>
+<li>Mit Spannung wird die Mission der 2003 gestarteten japanischen Sonde Hayabusa (MUSES-C) beobachtet. Sie soll 2005 den Asteroiden Itokawa erreichen, dort Proben nehmen und sie im Juni 2007 zur Erde zurückbringen.
+</li>
+</p>

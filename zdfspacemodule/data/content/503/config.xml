@@ -1,0 +1,35 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Mars Express</title>
+	
+	<speaker lo="speaker/high/mars_express.mp3" hi="speaker/high/mars_express.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/vorstart.jpg" thumb="images/thumbs/vorstart.jpg" popup="images/popups/vorstart.jpg" width="1024" height="1024">Die ESA-Sonde Mars Express nach der Montage.</img>
+		<img loc="images/fullScale/orbit.jpg" thumb="images/thumbs/orbit.jpg" popup="images/popups/orbit.jpg" width="1256" height="1024">Grafik: Die Sonde in der Umlaufbahn.</img>
+		<img loc="images/fullScale/candor.jpg" thumb="images/thumbs/candor.jpg" popup="images/popups/candor.jpg" width="1191" height="855">Ein Bild der HRSC-Kamera: Die Wände der Schlucht Candor Chasma.</img>
+		<img loc="images/fullScale/krater.jpg" thumb="images/thumbs/krater.jpg" popup="images/popups/krater.jpg" width="1226" height="1024">Das Bild zeigt den Krater Hale im Argyre-Becken auf der Südhalbkugel.</img>
+		<img loc="images/fullScale/canyon2.jpg" thumb="images/thumbs/canyon2.jpg" popup="images/popups/canyon2.jpg" width="1280" height="896">Perspektivischer Blick in einen Teil des Valles Marineris.</img>
+		<img loc="images/fullScale/claritas.jpg" thumb="images/thumbs/claritas.jpg" popup="images/popups/claritas.jpg" width="1280" height="869">Das Grabensystem von Claritas Fossae.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="500" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="515" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="310" loc="text1.txt"/>
+		<html x="140" y="285" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="390" id="s_ornament"/>
+		<img rpc="gotoImage,this,4" x="22" y="290" width="110" height="74" loc="canyon_1.jpg"/>
+	</infoScreen>
+
+</config>

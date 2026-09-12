@@ -1,0 +1,16 @@
+<p class='headline'>Ganymed
+
+
+</p>
+<p>
+<li>Der Mond hat einen Durchmesser von 5262 Kilometern.
+</li>
+<li>Ganymed ist 1,07 Millionen Kilometer von Jupiter entfernt.
+</li>
+<li>Er umläuft den Planeten in 7,16 Tagen.
+</li>
+<li>Die Oberfläche ist von einer über 100 Kilometer dicken Eiskruste bedeckt. Darunter gibt es eine dicke Schicht schlammartiger Materie und einen riesigen Kern aus Fels und Eisen, der vermutlich fast halb so groß ist wie der ganze Mond. 
+</li>
+<li>Kraterlandschaften, Bergkämme und kilometerlange Täler wechseln sich ab.
+</li>
+</p>

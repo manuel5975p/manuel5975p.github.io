@@ -1,0 +1,12 @@
+<p class='headline'>Sonneneruption
+
+
+</p>
+<p>
+<li>Sonneneruptionen (auch "Flares") sind sehr rasche Strahlungsemissionen, die fast ausschließlich von riesigen Explosionen in den Sonnenflecken oder nahen der Pole ausgehen. Dabei wird verstärkt Strahlung im ultravioletten und Röntgenbereich ausgesendet, aber auch Protonen, Elektronen und Ionen.
+</li>
+<li>Am Tag gibt es fünf bis zehn Eruptionen. Eine dauert in der Regel nur wenige Minuten, in seltenen Fällen aber bis zu drei Stunden. Es gibt Phasen, in denen die Sonne sehr aktiv ist und Phasen, in denen sie kaum aktiv ist. Diese Phasen können Jahrzehnte dauern.
+</li>
+<li>Auf der Erde lösen starke Eruptionen geomagnetische Ströme aus, die als Nordlichter erscheinen können. Die Ströme stören aber auch den Funkverkehr und den Betrieb von Satelliten. Die Partikel können Astronauten in der Erdumlaufbahn gefährlich werden. 
+</li>
+</p>

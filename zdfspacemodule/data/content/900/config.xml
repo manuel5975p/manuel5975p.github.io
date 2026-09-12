@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Neptun</title>
+	
+	<speaker lo="speaker/high/neptun.mp3" hi="speaker/high/neptun.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/neptun.jpg" thumb="images/thumbs/neptun.jpg" popup="images/popups/neptun.jpg" width="1000" height="1000">Das Hubble-Bild zeigt die Farbenpracht des Neptun.</img>
+		<img loc="images/fullScale/neptunnah.jpg" thumb="images/thumbs/neptunnah.jpg" popup="images/popups/neptunnah.jpg" width="945" height="870">Das Bild schoss die Sonde Voyager 2 bei ihrem Vorbeiflug 1989.</img>
+		<img loc="images/fullScale/wolken.jpg" thumb="images/thumbs/wolken.jpg" popup="images/popups/wolken.jpg" width="682" height="596">Wolkenspiele auf dem Neptun.</img>
+		<img loc="images/fullScale/neptunsued.jpg" thumb="images/thumbs/neptunsued.jpg" popup="images/popups/neptunsued.jpg" width="884" height="698">Die südliche Hemisphäre des Planeten.</img>
+		<img loc="images/fullScale/triton.jpg" thumb="images/thumbs/triton.jpg" popup="images/popups/triton.jpg" width="1280" height="996">Die abwechslungsreiche Oberfläche des Mondes Triton.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="380" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="450" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="395" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="520" id="s_ornament"/>
+		<img rpc="gotoImage,this,2" x="22" y="400" width="110" height="94" loc="wolken_1.jpg"/>
+	</infoScreen>
+
+</config>

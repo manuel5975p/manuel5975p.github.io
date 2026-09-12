@@ -1,0 +1,31 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Sonneneruption</title>
+	
+	<speaker lo="speaker/high/sonneneruption.mp3" hi="speaker/high/sonneneruption.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/eruption2.jpg" thumb="images/thumbs/eruption2.jpg" popup="images/popups/eruption2.jpg" width="540" height="540">SOHO-Bild von der größten bisher registrierten Sonneneruption im Frühjahr 2001.</img>
+		<img loc="images/fullScale/eruption.jpg" thumb="images/thumbs/eruption.jpg" popup="images/popups/eruption.jpg" width="540" height="405">Das SOHO-Bild zeigt eine Sonneneruption im Jahr 2002.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_3_l.swf" hi="videos/high/041216_sonnensystem_3_h.swf" thumb="videos/thumbs/041216_sonnensystem_3.jpg" volume="0">Eruptionen auf der Sonnenoberfläche</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="150" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="340" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="260" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="400" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="265" width="110" height="110" loc="eruption2_1.jpg"/>
+	</infoScreen>
+
+</config>

@@ -1,0 +1,14 @@
+<p class='headline'>Europa
+
+
+</p>
+<p>
+<li>Der Mond hat einen Durchmesser von 3138 Kilometern.
+</li>
+<li>Europa ist 670.900 Kilometer von Jupiter entfernt.
+</li>
+<li>Er umläuft den Planeten in 3,55 Tagen.
+</li>
+<li>Die Oberfläche ist von einer fünf Kilometer dünnen rissigen Eisschicht bedeckt. Darunter werden ein oder mehrere Ozeane vermutet, die 50 Kilometer tief sein können.
+</li>
+</p>

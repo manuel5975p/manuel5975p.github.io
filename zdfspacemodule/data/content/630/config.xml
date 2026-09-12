@@ -1,0 +1,31 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Ganymed</title>
+	
+	<speaker lo="speaker/high/ganymed.mp3" hi="speaker/high/ganymed.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/ganymed.jpg" thumb="images/thumbs/ganymed.jpg" popup="images/popups/ganymed.jpg" width="800" height="800">Galileo-Bild: Ganymed, der größte Jupiter-Mond</img>
+		<img loc="images/fullScale/krater.jpg" thumb="images/thumbs/krater.jpg" popup="images/popups/krater.jpg" width="830" height="650">Kraterlandschaft auf dem Ganymed. Die Nahaufnahme schoss Voyager 1.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="220" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="240" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="180" loc="text1.txt"/>
+		<html x="140" y="295" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="425" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="300" width="110" height="110" loc="ganymed_1.jpg"/>
+	</infoScreen>
+
+</config>

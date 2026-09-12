@@ -1,0 +1,30 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Deimos</title>
+	
+	<speaker lo="speaker/high/deimos.mp3" hi="speaker/high/deimos.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/deimos.jpg" thumb="images/thumbs/deimos.jpg" popup="images/popups/deimos.jpg" width="1170" height="1024">Eines des ganz seltenen Bilder von Deimos.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="215" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="310" loc="text1.txt"/>
+		<html x="140" y="225" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="355" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="230" width="110" height="102" loc="deimos_1.jpg"/>
+	</infoScreen>
+
+</config>

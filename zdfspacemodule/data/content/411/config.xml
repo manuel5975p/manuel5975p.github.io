@@ -1,0 +1,39 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Mondlandung</title>
+	
+	<speaker lo="speaker/high/mondlandung.mp3" hi="speaker/high/mondlandung.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/saturn.jpg" thumb="images/thumbs/saturn.jpg" popup="images/popups/saturn.jpg" width="640" height="480">Start von Apollo 11 mit einer Saturn-V-Rakete</img>
+		<img loc="images/fullScale/abdruck.jpg" thumb="images/thumbs/abdruck.jpg" popup="images/popups/abdruck.jpg" width="640" height="480">Der erste Fußabdruck auf dem Mond</img>
+		<img loc="images/fullScale/buzz.jpg" thumb="images/thumbs/buzz.jpg" popup="images/popups/buzz.jpg" width="640" height="480">Buzz Aldrin – der zweite Mann auf dem Mond. Das Foto schoss Neil Armstrong.</img>
+		<img loc="images/fullScale/mitfahne.jpg" thumb="images/thumbs/mitfahne.jpg" popup="images/popups/mitfahne.jpg" width="640" height="640">Apollo-17-Astronaut Harrison H. Schmitt vor dem Lander und dem Lunar Rover.</img>
+		<img loc="images/fullScale/apollo12.jpg" thumb="images/thumbs/apollo12.jpg" popup="images/popups/apollo12.jpg" width="516" height="387">Apollo-12-Astronaut Alan Bean verlässt 1969 die Landekapsel Intrepid.</img>
+		<img loc="images/fullScale/fahne.jpg" thumb="images/thumbs/fahne.jpg" popup="images/popups/fahne.jpg" width="450" height="350">Fahnen-Appell auf dem Mond: Apollo 12 zeigt Flagge.</img>
+		<img loc="images/fullScale/cernan.jpg" thumb="images/thumbs/cernan.jpg" popup="images/popups/cernan.jpg" width="450" height="450">Apollo-17-Astronaut Eugene Cernan posiert vor der Erde.</img>
+		<img loc="images/fullScale/lunarrover.jpg" thumb="images/thumbs/lunarrover.jpg" popup="images/popups/lunarrover.jpg" width="640" height="640">Erst ab 1972 kam der Lunar Rover zum Einsatz.</img>
+		<img loc="images/fullScale/sonnemond.jpg" thumb="images/thumbs/sonnemond.jpg" popup="images/popups/sonnemond.jpg" width="360" height="463">Die Sonne scheint auf den Mond. Foto der Apollo-15-Mission.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_6_l.swf" hi="videos/high/041216_sonnensystem_6_h.swf" thumb="videos/thumbs/041216_sonnensystem_6.jpg" volume="40">Start einer Saturn-V-Rakete</vid>
+		<vid lo="videos/low/041216_sonnensystem_16_l.swf" hi="videos/high/041216_sonnensystem_16_h.swf" thumb="videos/thumbs/041216_sonnensystem_16.jpg" stopSpeaker="true" volume="70">Impressionen: Astronauten auf dem Mond</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="510" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="550" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="250" loc="text1.txt"/>
+		<html x="160" y="300" width="130" height="100" loc="text2.txt"/>   
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="470" id="s_ornament"/>
+	    <img rpc="gotoImage,this,3" x="22" y="305" width="130" height="130" loc="mitfahne_1.jpg"/>  
+	</infoScreen>
+
+</config>

@@ -1,0 +1,31 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Voyager 2</title>
+	
+	<speaker lo="speaker/high/voyager2.mp3" hi="speaker/high/voyager2.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/voyager.jpg" thumb="images/thumbs/voyager.jpg" popup="images/popups/voyager.jpg" width="800" height="594">NASA-Grafik: Eine der fast baugleichen Voyager-Sonden im All.</img>
+		<img loc="images/fullScale/goldeneplatte.jpg" thumb="images/thumbs/goldeneplatte.jpg" popup="images/popups/goldeneplatte.jpg" width="380" height="382">Auf dieser Kupfer-Platte stellt sich die Menschheit in knappen Symbolen vor.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_15_l.swf" hi="videos/high/041216_sonnensystem_15_h.swf" thumb="videos/thumbs/041216_sonnensystem_15.jpg" stopSpeaker="true" volume="100">Voyager 2 passiert Neptun und den Mond Triton</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="430" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="460" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="150" y="395" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="510" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="400" width="120" height="87" loc="voyager_1.jpg"/>
+	</infoScreen>
+
+</config>

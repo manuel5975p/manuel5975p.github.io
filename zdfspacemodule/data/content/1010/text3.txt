@@ -1,0 +1,16 @@
+<p class='headline'>Charon
+
+
+</p>
+<p>
+<li>Durchmesser: 1172 km Kilometer (etwa halb so groß wie Pluto)
+</li>
+<li>Entfernung zu Pluto: 19.640 Kilometer
+</li>
+<li>Ein Umlauf um den Pluto dauert sechs Tage und neun Stunden
+</li>
+<li>Der Mond ist vermutlich durch einen mächtigen Einschlag auf dem Pluto entstanden.
+</li>
+<li>Die Zusammensetzung ist unbekannt. Wahrscheinlich ist die Oberfläche von Wassereis bedeckt. Eine erkennbare Atmosphäre gibt es offenbar nicht. 
+</li>
+</p>

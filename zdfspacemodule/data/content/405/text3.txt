@@ -1,0 +1,20 @@
+<p class='headline'>Sputnik
+
+
+</p>
+<p>
+<li>Die 83 Kilo schwere Sonde mit einem Durchmesser von 58 cm wurde am 4.10.1957 von einer umgebauten Interkontinentalrakete ins All geschossen.
+</li>
+<li>Sputnik 1 blieb 21 Tage lang im Orbit aktiv, umkreiste die Erde alle 98 Minuten und sendete ein Piep-Signal. 96 Tage nach dem Start verglühte der Satellit beim Eintritt in die Atmosphäre.
+</li>
+<li>Die USA reagierten im Januar 1958 mit dem Start des Satelliten Explorer 1. Im Oktober darauf wurde die Raumfahrtagentur NASA gegründet.
+</li>
+<li>Die Sowjetunion schickte unter der Bezeichnung Sputnik neun weitere Satelliten in die Umlaufbahn. Diese waren zum Teil aber viel größer und sahen völlig anders aus. 
+</li>
+<li>Sputnik 2 zum Beispiel war eine über 500 Kilo schwere Kapsel, in der die Hündin Laika im November 1957 ins All flog. Dort sollte sie etwa zehn Tage lang überleben. Vermutlich starb sie aber schon nach wenigen Stunden an der Hitze und dem Stress. Da es noch keine Möglichkeit gab, sie zurückzuholen, war ihr Tod einkalkuliert.
+</li>
+<li>Erst der 1327 Kilo schwere Sputnik 3 lieferte im Mai 1958 wissenschaftlich verwertbare Daten. Der Satellit sollte eigentlich der erste im All sein. Sein Bau dauerte  der Sowjet-Führung aber zu lange. Sputnik 1 war wissenschaftlich wertlos, konnte aber sehr schnell - noch vor einem US-Satelliten - gestartet werden.
+</li>
+<li>Auch die 1960 und 1961durchgeführten Testflüge mit der Wostok-Kapsel wurden Sputnik genannt. Erst danach fanden die Sowjets andere Namen.
+</li>
+</p>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Spacemodule (Ruffle)</title>
+<link rel="icon" href="favicon.ico">
+<style>
+  html,body { margin:0; height:100%; background:#000; display:flex; align-items:center; justify-content:center; }
+  #container { position:relative; width:800px; height:600px; }
+  #container ruffle-player, #container ruffle-embed { width:800px; height:600px; display:block; }
+  /* HTML video overlay driven by videoHook.swf (info system, high-quality videos) */
+  #smVideo { position:absolute; display:none; background:#000; object-fit:contain; pointer-events:none; }
+  #credits { position:fixed; right:12px; bottom:8px; font:12px sans-serif; color:#666; text-decoration:none; }
+  #credits:hover { color:#ccc; }
+  #creditsOverlay { position:fixed; inset:0; background:rgba(0,0,0,.8); z-index:10; overflow:auto; }
+  #creditsOverlay[hidden] { display:none; }
+  #creditsPanel { max-width:860px; margin:4vh auto; padding:1.5em 2em; background:#111; color:#ddd;
+    font:15px/1.5 sans-serif; border:1px solid #333; position:relative; }
+  #creditsPanel a { color:#8cf; } #creditsPanel p { margin:0 0 .3em; } #creditsPanel h2 { margin-top:1.4em; }
+  #creditsPanel h1 { font-size:1.4em; margin-top:0; }
+  #creditsClose { position:absolute; top:.6em; right:.8em; background:none; border:0; color:#888;
+    font:20px sans-serif; cursor:pointer; } #creditsClose:hover { color:#fff; }
+</style>
+<script>
+  // Called from videoHook.swf via ExternalInterface (or getURL javascript:) -- see
+  // ZDF_SpaceModul_source/src/data/general/app/iface/video_hook.as.
+  (function () {
+    let v = null;
+    function el() {
+      if (!v) {
+        v = document.createElement("video");
+        v.id = "smVideo";
+        v.playsInline = true;
+        v.preload = "auto";
+        document.getElementById("container").appendChild(v);
+      }
+      return v;
+    }
+    window.smVideoOpen = function (src, rect) {
+      const [x, y, w, h, vol] = String(rect).split(",").map(Number);
+      const e = el();
+      e.style.left = x + "px"; e.style.top = y + "px";
+      e.style.width = w + "px"; e.style.height = h + "px";
+      e.volume = Math.max(0, Math.min(1, (isNaN(vol) ? 100 : vol) / 100));
+      e.style.display = "block";
+      e.src = src;
+      e.play().catch(err => logLine("smVideo play failed: " + err));
+      logLine("smVideoOpen " + src + " @ " + rect);
+    };
+    window.smVideo = function (cmd, arg) {
+      const e = el();
+      switch (String(cmd)) {
+        case "play": e.play().catch(() => {}); break;
+        case "pause": e.pause(); break;
+        case "seek": if (e.duration) e.currentTime = Math.max(0, Math.min(1, Number(arg))) * e.duration; break;
+        case "frac": return e.duration ? String(e.currentTime / e.duration) : "0";
+        case "close": e.pause(); e.removeAttribute("src"); e.load(); e.style.display = "none"; break;
+      }
+      return undefined;
+    };
+  })();
+</script>
+<script>window.logLine = function () {};</script>
+<script src="ruffle/ruffle.js"></script>
+</head>
+<body>
+<div id="container"></div>
+<script>
+  window.RufflePlayer = window.RufflePlayer || {};
+  window.addEventListener("load", () => {
+    const ruffle = window.RufflePlayer.newest();
+    logLine("RUFFLE_VERSION " + JSON.stringify(window.RufflePlayer.version || ruffle.version || "unknown"));
+    const player = ruffle.createPlayer();
+    player.style.width = "800px";
+    player.style.height = "600px";
+    document.getElementById("container").appendChild(player);
+    player.setAttribute("tabindex", "0");
+    player.ruffle().load({
+      url: "start.swf?noIntro=0&forceIntro=0",
+      base: ".",
+      quality: "high",
+      backgroundColor: "#000000",
+      scale: "showAll",
+      menu: false,
+      logLevel: "info",
+      allowScriptAccess: true,   // videoHook.swf <-> smVideo* via ExternalInterface
+      playerVersion: 7,
+      preferredRenderer: new URLSearchParams(location.search).get("renderer") || undefined,
+    }).then(() => { player.focus(); logLine("PLAYER_LOADED"); });
+    player.addEventListener("click", () => player.focus());
+  });
+</script>
+<a id="credits" href="NOTICE.html">Credits &amp; rights</a>
+<div id="creditsOverlay" hidden><div id="creditsPanel"><button id="creditsClose" title="Close">&times;</button>
+<h1>ZDF Spacemodul (2005), offline preservation build</h1>
+<p>Built 2026-09-14. Private, noncommercial preservation build so the work still runs after the end of Flash Player.</p>
+<p>Not an official release.</p>
+<h2>Original work</h2>
+<p>ZDF, Zweites Deutsches Fernsehen, Mainz: all content (texts, images, videos, narration, music, sound design). All rights reserved.</p>
+<p>Powerflasher GmbH, Aachen, today Interactive Pioneers GmbH, Aachen: application, engine and interface. All rights reserved.</p>
+<h2>Ruffle</h2>
+<p>Ruffle, the Ruffle contributors, <a href="ruffle/LICENSE_MIT" target="_blank" rel="noopener">MIT</a> and <a href="ruffle/LICENSE_APACHE" target="_blank" rel="noopener">Apache 2.0</a> licenses.</p>
+</div></div>
+<script>
+  (function () {
+    const ov = document.getElementById('creditsOverlay');
+    const show = (on) => { ov.hidden = !on; if (!on) { const p = document.querySelector('#container ruffle-player, #container ruffle-embed'); p && p.focus(); } };
+    document.getElementById('credits').addEventListener('click', e => { e.preventDefault(); show(true); });
+    document.getElementById('creditsClose').addEventListener('click', () => show(false));
+    ov.addEventListener('click', e => { if (e.target === ov) show(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !ov.hidden) show(false); }, true);
+  })();
+</script>
+</body>
+</html>

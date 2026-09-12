@@ -1,0 +1,16 @@
+<p class='headline'>Deimos
+
+
+</p>
+<p>
+<li>Maße: 15 auf 12 auf 11 Kilometer
+</li>
+<li>Deimos ist nach einem der beiden Söhne des griechischen Kriegsgottes Ares (römischer Name: Mars) benannt.
+</li>
+<li>Entfernung zu Mars: 23.400 Kilometer.
+</li>
+<li>Ein Umlauf um den Mars dauert 30 Stunden und 17 Minuten (1,26 Tage)
+</li>
+<li>Deimos besteht - wie Phobos - aus Karbon-reichem Gestein und Eis. Möglicherweise ist der Mond ein ehemaliger Asteroid.
+</li>
+</p>

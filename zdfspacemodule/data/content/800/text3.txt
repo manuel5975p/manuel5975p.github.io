@@ -1,0 +1,34 @@
+<p class='headline'>Uranus
+
+
+</p>
+<p>
+<li>Mit einem Durchmesser von 51.118 Kilometern ist Uranus der drittgrößte Planet im System (viermal so groß wie die Erde).
+</li>
+<li>Der Planet besteht zu 80 Prozent aus Wasserstoff. Außerdem gibt es Methan, Wassereis und sehr viel Helium. Vermutlich hat Uranus einen felsigen Kern. Eine innere Energiequelle gibt es nicht.
+</li>
+<li>Oberflächen-Temperatur: minus 220 Grad Celsius 
+</li>
+<li>Entfernung zur Sonne: 2,87 Milliarden Kilometer.
+</li>
+<li>Eine Umrundung der Sonne dauert 84 Jahre.
+</li>
+<li>Der Uranus-Tag dauert 17 Stunden und 12 Minuten.
+</li>
+<li>Wie Jupiter, Saturn und Neptun hat auch Uranus ein Ringsystem. Elf einzelne Ringe aus kleinen, dunklen Eisbrocken sind bekannt. Wegen ihrer geringen Dichte sind sie kaum zu sehen.
+</li>
+<li>Uranus hat 21 bekannte Monde. Der größte ist Titania mit einem Durchmesser von 1580 Kilometern, der kleinste, Cordelia, misst 26 Kilometer.
+</li>
+<li>Als bisher einzige Sonde passierte Voyager 2 den Planeten im Jahr 1986.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die <a href="asfunction:gotoContent,this,601">Voyager-2</a>-Mission
+</li>
+</p>

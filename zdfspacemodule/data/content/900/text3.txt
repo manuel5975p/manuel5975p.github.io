@@ -1,0 +1,34 @@
+<p class='headline'>Neptun
+
+
+</p>
+<p>
+<li>Durchmesser: 49.528 km (fast viermal so groß wie die Erde)
+</li>
+<li>Der gesteinsartige Kern ist etwa 15.000 Kilometer mächtig. Umgeben wird er von einem Mantel aus gefrorenem oder flüssigem Wasserstoff, Helium und Methan. 
+</li>
+<li>Ein Neptun-Tag dauert 16 Stunden und sechs Minuten.
+</li>
+<li>Der Neptun umläuft die Sonne in 164,79 Jahren.
+</li>
+<li>Mittlere Entfernung zur Sonne: 4,5 Milliarden Kilometer
+</li>
+<li>Mittlere Temperatur auf der Oberfläche:  -220 °C
+</li>
+<li>Neptun hat acht bekannte Monde, darunter Triton (Durchmesser: 2700 Kilometer) und Nereide, der Neptun in einer lang gestreckten Ellipse umläuft.
+</li>
+<li>Neptun hat ein schmales Ringsystem, das aus Staubteilchen und Brocken besteht und bis zu 40.000 Kilometer hinausreicht. 
+</li>
+<li>Als bisher einzige Sonde erreichte Voyager 2 den Neptun im Jahr 1989. Sie passierte den Planeten im Abstand von nur 5000 Kilometern.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die <a href="asfunction:gotoContent,this,601">Voyager-2</a>-Mission
+</li>
+</p>

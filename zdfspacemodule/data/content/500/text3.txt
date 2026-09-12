@@ -1,0 +1,44 @@
+<p class='headline'>Mars
+
+
+</p>
+<p>
+<li>Durchmesser: 6794 Kilometer (die Erde ist etwa doppelt so groß)
+</li>
+<li>Der Planet hat einen 3000 Kilometer dicken Kern aus Eisen und Eisenverbindungen. Umgeben wird er von einem Silikatmantel und einer 100 Kilometer dicken Kruste.
+</li>
+<li>Die dünne Atmosphäre besteht zu 95 Prozent aus Kohlendioxid, zu drei Prozent aus Stickstoff und zu zwei Prozent aus Argon.
+</li>
+<li>Ein Mars-Tag dauert 24 Stunden und 37 Minuten (fast eine dreiviertel Stunde länger als der Erden-Tag). Für die Missions-Experten der NASA gibt es extra entwickelte Mars-Armbanduhren.
+</li>
+<li>Der Mars umläuft die Sonne in 1,9 Jahren oder fast 687 Tagen.
+</li>
+<li>Mittlere Entfernung zur Sonne: 227,9 Millionen Kilometer.
+</li>
+<li>Die Abweichung der Mars-Bahn ist größer als bei anderen Planeten. Deshalb variiert der Abstand zur Erde zwischen 55,8 Millionen und 399,9 Millionen Kilometern.
+</li>
+<li>Temperatur auf der Oberfläche: Zwischen -140 °C und +20 °C 
+</li>
+<li>Mars zählt zu den erdähnlichen Planeten. Seine Oberfläche hat sich mehrfach durch Vulkanismus, Einschläge anderer Himmelskörper und durch Plattenverschiebungen verändert. Die eisbedeckten Pole wachsen und schrumpfen mit den Jahreszeiten. Die Achsenneigung ähnelt der der Erde.
+</li>
+<li>Geologische Besonderheiten: Olympus Mons ist mit 27 Kilometern der höchste Vulkan des Sonnensystems. Der Canyon Valles Marineris lässt auch den Grand Canyon alt aussehen: Er ist 4600 Kilometer lang, 70 Kilometer breit und bis zu sieben Kilometer tief.
+</li>
+<li>Seit 1965 sind über 30 Mars-Missionen auf den Weg gebracht worden. Nur etwa die Hälfte davon war erfolgreich. Dazu zählen neben Mars Express die US-Missionen Pathfinder, 2001 Odyssey und die Mars Exploration Rover.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die Mars Rover <a href="asfunction:gotoContent,this,501">Spirit und Opportunity
+</a> 
+</li>
+<li>Die Sonde <a href="asfunction:gotoContent,this,502">Pathfinder
+</a> 
+</li>
+<li>Die <a href="asfunction:gotoContent,this,503">Mars Express</a> Mission
+</li>
+</p>

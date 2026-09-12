@@ -1,0 +1,16 @@
+<p class='headline'>Venus Express
+
+
+</p>
+<p>
+<li>Venus Express soll Ende 2005 mit einer Sojus-Fregat-Rakete von Baikonur aus ins All gebracht werden. Ihre Ankunft ist für Frühling 2006 geplant.
+</li>
+<li>Die Mission soll etwa 500 Tage dauern (zwei Venus-Tage). Dabei nähert sich die Sonde der Venus bis auf  250 Kilometer.
+</li>
+<li>Hauptziel der Mission ist es, eine genaue Karte von der Venus-Oberfläche zu erstellen. Außerdem wird die Sonde Atmosphäre und Wolken untersuchen.
+</li>
+<li>Die Sonde ist 1,7 Meter hoch und 1,4 Meter breit. Sie wiegt 1244 Kilogramm. Die Solarflügel messen zusammen 5,7 Quadratmeter.
+</li>
+<li>Im Gegensatz zu Mars Express fehlen der Sonde ein Lander wie Beagle 2 und ein Tiefenradar wie MARSIS. Dafür ist Venus Express deutlich besser gegen Hitze abgeschirmt. 
+</li>
+</p>

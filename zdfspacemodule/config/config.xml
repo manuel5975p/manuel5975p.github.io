@@ -1,0 +1,7 @@
+<!-- pfade konfigurieren etc. -->
+<test>
+	<bla name="bla"/>
+	<blubb name="blubb"/>
+	<schwibb name="schwibb"/>
+	<schwubb name="schwubb"/>
+</test>

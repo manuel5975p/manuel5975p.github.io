@@ -1,0 +1,20 @@
+<p class='headline'>Mondlandung
+
+
+</p>
+<p>
+<li>Der erste Mensch auf dem Mond war Neil Armstrong. Er flog mit Apollo 11 dorthin und landete am 20. Juli 1969 in Begleitung von Buzz Aldrin mit der Fähre Eagle.
+</li>
+<li>Die NASA flog zwischen 1969 und 1972 sechs erfolgreiche Missionen zum Mond. Apollo 13 schaffte es zwar zum Mond, musste aber wegen technischer Probleme auf die Landung verzichten.
+</li>
+<li>Insgesamt waren zwölf Astronauten rund 80 Stunden auf dem Mond. Sie brachten 382 Kilogramm Mondgestein mit zur Erde. Außerdem führten sie Experimente, durch, mit denen viel über die Beschaffenheit des Erdtrabanten herausgefunden wurde.
+</li>
+<li>Bei den letzten drei Missionen 1971 und 1972 kam das Lunar Rover Vehicle (LRV) zum Einsatz. Der über drei Meter lange "Geländewagen" bot zwei Astronauten Platz.  Mit dem LRV bewegten sich die Astronauten in einem Radius von 9,5 Kilometern rund um den Landeplatz.
+</li>
+<li>Trägerrakete für die Apollo-Missionen war die über 110 Meter große und 2700 Tonnen schwere Saturn V. Bis heute ist sie die stärkste Rakete, die je gebaut wurde. Als "Vater" der Saturn V gilt Wernher von Braun.
+</li>
+<li>Während des Apollo-Programms stieg das NASA-Budget von einer Milliarde auf bis zu 5,3 Milliarden Dollar an. 400.000 Menschen arbeiteten zeitweise an dem Programm.
+</li>
+<li>Seit 1972 hat kein Mensch mehr den Mond betreten. Die USA wollen frühestens 2015 wieder bemannte Mond-Missionen fliegen.
+</li>
+</p>

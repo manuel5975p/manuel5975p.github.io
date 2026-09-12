@@ -1,0 +1,32 @@
+<p class='headline'>Saturn
+
+
+</p>
+<p>
+<li>Durchmesser: 120.536 km (rund zehnmal größer als die Erde)
+</li>
+<li>Der Planet hat einen kleinen felsigen Kern und besteht zu 75 % aus Wasserstoff und zu etwa 25 % aus Helium; es gibt auch Spuren von Wasser und Methan
+</li>
+<li>Ein Saturn-Tag dauert 10 Stunden und 39 Minuten
+</li>
+<li>Umlauf um die Sonne in 29,46 Jahren
+</li>
+<li>Entfernung zur Sonne: Etwa 1430 Millionen Kilometer
+</li>
+<li>Temperatur auf der Oberfläche: -180 °C
+</li>
+<li>Monde: Über 30, darunter Titan
+</li>
+<li>Das Ringsystem hat einen Durchmesser von 278.000 Kilometern, ist aber nur weniger als einen Kilometer dick.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die Doppelsonde <a href="asfunction:gotoContent,this,720">Cassini-Huygens</a>
+</li>
+</p>

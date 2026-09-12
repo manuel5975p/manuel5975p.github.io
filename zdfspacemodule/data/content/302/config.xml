@@ -1,0 +1,32 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Venus Express</title>
+	
+	<speaker lo="speaker/high/venus_express.mp3" hi="speaker/high/venus_express.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/venusexpress.jpg" thumb="images/thumbs/venusexpress.jpg" popup="images/popups/venusexpress.jpg" width="400" height="286">Grafik: Venus Express kreist um den Planeten Venus.</img>
+		<img loc="images/fullScale/venustest.jpg" thumb="images/thumbs/venustest.jpg" popup="images/popups/venustest.jpg" width="940" height="622">Vor dem Start wird die Sonde in Alenia (Italien) gründlich getestet.</img>
+		<img loc="images/fullScale/express.jpg" thumb="images/thumbs/express.jpg" popup="images/popups/express.jpg" width="1024" height="768">Grafik: Die Sonde – von der Oberfläche aus betrachtet.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="330" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="220" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="340" id="s_ornament"/>
+		<img rpc="gotoImage,this,2" x="22" y="225" width="110" height="80" loc="express_1.jpg"/>
+	</infoScreen>
+
+</config>

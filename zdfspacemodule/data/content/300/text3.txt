@@ -1,0 +1,41 @@
+<p class='headline'>Venus
+
+
+</p>
+<p>
+<li>Durchmesser: 12.103 Kilometer (Erde: 12.756)
+</li>
+<li>Der Planet hat - ähnlich wie die Erde - einen Eisenkern (etwa 3000 Kilometer Durchmesser), einen geschmolzenen felsigen Mantel und eine 20 Kilometer dicke, steinige Kruste.
+</li>
+<li>Venus ist von einer dicken Wolkenhülle umgeben, die die Oberfläche nach dem Treibhaus-Prinzip aufheizt. Die Atmosphäre besteht zum größten Teil aus Kohlendioxid (95%). Stickstoff macht fast fünf Prozent aus. Der Druck auf der Oberfläche ist etwa 90 mal so groß wie auf der Erde.
+</li>
+<li>Ein Venus-Tag dauert 243 Erdentage. Der Planet dreht sich sehr langsam und  - gemessen an allen anderen Planeten außer Pluto - in die entgegengesetzte Richtung (von Osten nach Westen). 
+</li>
+<li>Ein Venus-Jahr dauert 224,7 Erdentage. Das Jahr ist also kürzer als der Tag.
+</li>
+<li>Erde und Venus können sich bis auf 39 Millionen Kilometer nahe kommen. Der Planet ist deshalb nach Sonne und Mond der hellste Himmelskörper. Je nach Position wird er auch "Morgen-" oder "Abendstern" genannt.
+</li>
+<li>Die Oberfläche ist meist eben. Es gibt aber auch Hochländer, Gebirge und viele - meist inaktive - Vulkane.
+</li>
+<li>Mittlere Entfernung zur Sonne: 108,2 Millionen Kilometer
+</li>
+<li>Temperatur auf der Oberfläche: 462 °C
+</li>
+<li>Venus hat keine Monde. 
+</li>
+<li>Als erste Sonde überhaupt passierte Mariner 2 1962 den Planeten. Weitere US-Sonden waren Pioneer Venus (1978) und Magellan (1990). Die Sowjetunion schickte eine ganze Reihe von Venera-Sonden zum Planeten. Vier von ihnen landeten auf der Oberfläche.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die Sonde <a href="asfunction:gotoContent,this,301">Magellan
+</a> 
+</li> 
+<li>Die Sonde <a href="asfunction:gotoContent,this,302">Venus Express</a>
+</li>
+</p>

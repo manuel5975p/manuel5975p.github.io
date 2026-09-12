@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Mariner 10</title>
+	
+	<speaker lo="speaker/high/mariner10.mp3" hi="speaker/high/mariner10.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/mariner10.jpg" thumb="images/thumbs/mariner10.jpg" popup="images/popups/mariner10.jpg" width="607" height="768">Mariner 10 vor dem Start.</img>
+		<img loc="images/fullScale/merkuroberflaeche.jpg" thumb="images/thumbs/merkuroberflaeche.jpg" popup="images/popups/merkuroberflaeche.jpg" width="360" height="450">Montage aus Mariner-10-Bildern: Die Merkur-Oberfäche.</img>
+		<img loc="images/fullScale/boeschung.jpg" thumb="images/thumbs/boeschung.jpg" popup="images/popups/boeschung.jpg" width="356" height="311">Mariner-10-Bild: Eine mehrere Kilometer lange Böschung auf dem Planeten.</img>
+		<img loc="images/fullScale/messengerstart.jpg" thumb="images/thumbs/messengerstart.jpg" popup="images/popups/messengerstart.jpg" width="720" height="1024">Start der Sonde Messenger im August 2004.</img>
+		<img loc="images/fullScale/messenger.jpg" thumb="images/thumbs/messenger.jpg" popup="images/popups/messenger.jpg" width="377" height="300">Grafik: Messenger vor dem Merkur.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="360" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="220" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="410" id="s_ornament"/>
+		<img rpc="gotoImage,this,3" x="22" y="225" width="110" height="161" loc="messengerstart_1.jpg"/>
+	</infoScreen>
+
+</config>

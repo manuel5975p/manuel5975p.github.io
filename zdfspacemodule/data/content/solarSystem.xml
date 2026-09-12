@@ -1,0 +1,387 @@
+<!--
+Possible Children are:
+	- star
+	- planet
+	- moon
+	- imageSequence
+-->
+<solarSystem>
+	
+	<!-- start position -->
+	<start>
+		<pos x="-1299.45633099503" y="7969.93318173705"/>
+		<angle deg="-78.0008466661175"/>
+	</start>
+	
+	<!-- layout of the solar system -->
+	<layout>
+		<sections>
+			<section name="Sonne" id="100">
+				<pos x="0" y="0" z="0"/>
+				<size radius="500"/>
+				<children>
+					<star name="Sonne">
+						<diameter km="1392000"/>
+						<content id="100"/>
+						<texture id="sun"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="100"/>
+						<visit x="-1068.58890952527" y="0" fi="0"/>
+						<info><![CDATA[Name: Sonne
+Typ: G2 V Stern
+Durchmesser: 1,392 Mio. km 
+Rotations Dauer: 25400 Tage
+Oberfächenemperatur: 5500 °C]]></info>
+					</star>
+				</children>
+			</section>
+			<section name="Merkur" id="200">
+				<pos x="-2460" y="0" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Merkur">
+						<diameter km="4878"/>
+						<content id="200"/>
+						<texture id="mercury"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="15"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-2563.64327131406" y="-87.8476883766488" fi="28.2934977543554"/>
+						<info><![CDATA[Name: Merkur
+Typ: Planet
+Durchmesser: 4878 km
+Taglänge: 58,646 Tage
+Temperatur: -183 °C bis +467 °C]]></info>
+					</planet>
+				</children>
+			</section>
+			<section name="Venus" id="300">
+				<pos x="3640" y="-3480" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Venus">
+						<diameter km="12103"/>					
+						<content id="300"/>
+						<texture id="venus"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="39"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="4008.25850179251" y="-3534.38496227703" fi="161.334297258594"/>
+						<info><![CDATA[Name: Venus
+Typ: Planet
+Durchmesser: 12.103 km
+Taglänge: 243.020 Tage
+Temperatur: 462 °C]]></info>
+					</planet>
+				</children>
+			</section>
+			<section name="Erde" id="400">
+				<pos x="-1250" y="7450" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Erde">
+						<diameter km="12756"/>					
+						<content id="400"/>
+						<texture id="earth"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="39"/>
+						<inclination deg="10"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-1577.98842533128" y="7766.71655359373" fi="-56.3429858999185"/>
+						<info><![CDATA[Name: Erde
+Typ: Planet
+Durchmesser: 12.756 km
+Taglänge: 23.943 Std.
+Temperatur: -88 °C - 58 °C]]></info>
+					</planet>
+					<moon name="Mond">
+						<diameter km="3462"/>					
+						<content id="410"/>
+						<texture id="moon"/>
+						<pos x="400" y="0" z="0"/>
+						<size radius="6"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Mond
+Typ: Erde Mond
+Durchmesser: 3462,8 km
+Taglänge: 15.945 Tage
+Temperatur: -233 °C bis +123 °C]]></info>
+					</moon>
+				</children>
+			</section>
+			<section name="Mars" id="500">
+				<pos x="-6720" y="-7505" z="0"/>
+				<size radius="200" />
+				<children>
+					<planet name="Mars">
+						<diameter km="6794"/>					
+						<content id="500"/>
+						<texture id="mars"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="34"/>
+						<inclination deg="20"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Mars
+Typ: Planet
+Durchmesser: 6794 km
+Taglänge: 24.5 Std.
+Temperatur: -140 °C bis +20 °C]]></info>
+					</planet>
+					<moon name="Phobos">
+						<diameter km="20"/>					
+						<content id="510"/>
+						<texture id="phobos"/>
+						<pos x="100" y="0" z="0"/>
+						<size radius="2"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Phobos
+Typ: Mars Mond
+Maße: 27 auf 22 auf 18 km
+Temperatur: -112 °C bis -4 °C]]></info>
+					</moon>
+					<moon name="Deimos">
+						<diameter km="12"/>					
+						<content id="520"/>
+						<texture id="deimos"/>
+						<pos x="100" y="150" z="0"/>
+						<size radius="2"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Deimos
+Typ: Mars Mond
+Durchmesser: 15 auf 12 auf 11 km
+Marsumlauf: 1,26 Tage]]></info>
+					</moon>
+				</children>
+			</section>
+			<section name="Jupiter" id="600">
+				<pos x="14675" y="-2270" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Jupiter">
+						<diameter km="143000"/>					
+						<content id="600"/>
+						<texture id="jupiter"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="100"/>
+						<inclination deg="5"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="15396.9124669882" y="-2010.30648135979" fi="-172.570664425178"/>
+						<info><![CDATA[Name: Jupiter
+Typ: Planet
+Durchmesser: 143.000 km
+Taglänge: 9 Std. 50 Min.
+Sonnenumlauf: 11,86 Jahre
+Temperatur: -150 °C]]></info>
+					</planet>
+					<moon name="Io">
+						<diameter km="3630"/>					
+						<content id="610"/>
+						<texture id="io"/>
+						<pos x="400" y="0" z="0"/>
+						<size radius="5"/>
+						<inclination deg="5"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Io
+Typ: Jupiter Mond
+Durchmesser: 3.630 km
+Plantenentfernung: 421.000 km
+Planetenumlauf: 1,77 Tage]]></info>
+					</moon>
+					<moon name="Europa">
+						<diameter km="3138"/>					
+						<content id="620"/>
+						<texture id="europa"/>
+						<pos x="500" y="500" z="0"/>
+						<size radius="5"/>
+						<inclination deg="5"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Europa
+Typ: Jupiter Mond
+Durchmesser: 3.138 km
+Planetenentfernung: 670.900 km
+Planetenumlauf: 3,55 Tage]]></info>
+					</moon>
+					<moon name="Ganymed">
+						<diameter km="5262"/>					
+						<content id="630"/>
+						<texture id="ganymede"/>
+						<pos x="-600" y="0" z="0"/>
+						<size radius="5"/>
+						<inclination deg="5"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Ganymed
+Typ: Jupiter Mond
+Durchmesser: 5.262 km
+Planetenentfernung: 1.070.000 km
+Planetenumlauf: 7,16 Tage]]></info>
+					</moon>
+					<moon name="Kallisto">
+						<diameter km="4800"/>					
+						<content id="640"/>
+						<texture id="deimos"/>
+						<pos x="-600" y="-700" z="0"/>
+						<size radius="5"/>
+						<inclination deg="5"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Kallisto
+Typ: Jupiter Mond
+Durchmesser: 4.800 km
+Planetenentfernung: 1.883.000 km
+Planetenumlauf: 16,69 Tage]]></info>
+					</moon>
+				</children>
+			</section>
+			<section name="Saturn" id="700">
+				<pos x="15870" y="19245" z="0"/>
+				<size radius="510"/>
+				<children>
+					<planet name="Saturn">
+						<diameter km="120536"/>					
+						<content id="700"/>
+						<texture id="saturn"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="100"/>
+						<inclination deg="10"/>
+						<angularVelocity deg="0.001"/>
+						<visit x="16018.0434160799" y="20301.2683663972" fi="-110.944965590085"/>
+						<ring>
+							<texture1 id="saturnRing1"/>
+							<texture2 id="saturnRing2"/>
+							<inclinationFactor value="0.174532920820436"/>
+							<size width="280" height="210"/>
+						</ring>
+						<info><![CDATA[Name: Saturn
+Typ: Planet
+Durchmesser: 120.536 km
+Taglänge: 10 Std. 39 Min.
+Sonnenumlauf: 29,46 Jahre
+Temperatur: -180 °C]]></info>
+					</planet>
+					<moon name="Titan">
+						<diameter km="5150"/>					
+						<content id="710"/>
+						<texture id="titan"/>
+						<pos x="500" y="0" z="0"/>
+						<size radius="2"/>
+						<inclination deg="20"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Titan
+Typ: Saturn Mond
+Durchmesser: 5.150 km
+Planetenentfernung: 1.200.000 km
+Planetenumlauf: 16 Tage
+Temperatur: -180 °C]]></info>
+					</moon>
+					<imageSequence name="Cassini-Huygens">
+						<diameter km="0"/>					
+						<content id="720"/>
+						<sequence id="cassini72"/>
+						<pos x="150" y="400" z="-0.8"/>
+						<startAngle deg="180"/>
+						<size radius="2"/>
+						<visit x="16034.3487814819" y="19692.4736337184" fi="-118.599719939679"/>
+						<info><![CDATA[Name: Cassini-Huygens
+Typ: Sonde
+Gewicht: 5.575 kg
+Länge: 6,7 m]]></info>
+					</imageSequence>
+				</children>
+			</section>
+			<section name="Uranus" id="800">
+				<pos x="-39765" y="-7250" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Uranus">
+						<diameter km="51118"/>					
+						<content id="800"/>
+						<texture id="uranus"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="59"/>
+						<inclination deg="90"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-40156.8444207307" y="-7470.90905316689" fi="21.2503284327582"/>
+						<info><![CDATA[Name: Uranus
+Typ: Planet
+Durchmesser: 51.118 km
+Taglänge: 17 Std. 12 Min.
+Sonnenumlauf: 84 Jahre
+Temperatur: -220 °C]]></info>
+					</planet>
+				</children>
+			</section>
+			<section name="Neptun" id="900">
+				<pos x="-36615" y="-41740" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Neptun">
+						<diameter km="49528"/>					
+						<content id="900"/>
+						<texture id="neptune"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="59"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-36737.4862772503" y="-42145.6578210128" fi="61.9197122152058"/>
+						<info><![CDATA[Name: Neptun
+Typ: Planet
+Durchmesser: 49.528 km
+Taglänge: 16 Std. 6 Min.
+Sonnenumlauf: 164,79 Jahre
+Temperatur: -220 °C]]></info>
+					</planet>
+				</children>
+			</section>
+			<section name="Pluto" id="1000">
+				<pos x="46065" y="-52505" z="0"/>
+				<size radius="auto"/>
+				<children>
+					<planet name="Pluto">
+						<diameter km="2390"/>					
+						<content id="1000"/>
+						<texture id="pluto"/>
+						<pos x="0" y="0" z="0"/>
+						<size radius="19"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="46220.2584999998" y="-52592.5032248683" fi="129.987098706666"/>
+						<info><![CDATA[Name: Pluto
+Typ: Planet
+Durchmesser: 2.390 km
+Taglänge: 153 Std.
+Sonnenumlauf: 247,7 Jahre
+Temperatur: -220 °C]]></info>
+					</planet>
+					<moon name="Charon">
+						<diameter km="1172"/>					
+						<content id="1010"/>
+						<texture id="charon"/>
+						<pos x="200" y="0" z="0"/>
+						<size radius="5"/>
+						<inclination deg="0"/>
+						<angularVelocity deg="0.0015"/>
+						<visit x="-6772.48322482086" y="-7880.83500664506" fi="72.5046047245446"/>
+						<info><![CDATA[Name: Charon
+Typ: Pluto Mond
+Durchmesser: 1.172 km
+Planetenentfernung: 19,640 km
+Planetenumlauf: 6 Tage 9 Std.]]></info>
+					</moon>
+				</children>
+			</section>
+		</sections>
+	</layout>
+</solarSystem>

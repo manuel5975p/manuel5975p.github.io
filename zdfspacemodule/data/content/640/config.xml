@@ -1,0 +1,31 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Kallisto</title>
+	
+	<speaker lo="speaker/high/kallisto.mp3" hi="speaker/high/kallisto.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/callisto.jpg" thumb="images/thumbs/callisto.jpg" popup="images/popups/callisto.jpg" width="740" height="753">Galileo-Bild: Der vernarbte Mond Kallisto</img>
+		<img loc="images/fullScale/einschlag.jpg" thumb="images/thumbs/einschlag.jpg" popup="images/popups/einschlag.jpg" width="776" height="1024">Die Oberfläche sieht noch genauso aus wie vor Milliarden von Jahren.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="220" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="240" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="180" loc="text1.txt"/>
+		<html x="140" y="230" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="395" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="235" width="110" height="148" loc="einschlag_1.jpg"/>
+	</infoScreen>
+
+</config>

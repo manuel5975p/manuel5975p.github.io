@@ -1,0 +1,30 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Charon</title>
+	
+	<speaker lo="speaker/high/charon.mp3" hi="speaker/high/charon.mp3" />
+	
+	<images>
+		<!--img loc="" thumb="">des</img-->
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="210" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="215" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="340" loc="text1.txt"/>
+		<html x="140" y="285" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="370" id="s_ornament"/>
+		<img x="22" y="290" width="110" height="52" loc="pluto_charon_1.jpg"/>
+	</infoScreen>
+
+</config>

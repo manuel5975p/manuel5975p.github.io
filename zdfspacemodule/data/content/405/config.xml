@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Sputnik</title>
+	
+	<speaker lo="speaker/high/sputnik.mp3" hi="speaker/high/sputnik.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/sputnik.jpg" thumb="images/thumbs/sputnik.jpg" popup="images/popups/sputnik.jpg" width="640" height="480">Sputnik 1 – der erste Satellit im All.</img>
+		<img loc="images/fullScale/sputnikoffen.jpg" thumb="images/thumbs/sputnikoffen.jpg" popup="images/popups/sputnikoffen.jpg" width="432" height="606">Sputnik 1 in geöffnetem Zustand</img>
+		<img loc="images/fullScale/laika.jpg" thumb="images/thumbs/laika.jpg" popup="images/popups/laika.jpg" width="640" height="480">Die Hündin Laika an Bord von Sputnik 2</img>
+		<img loc="images/fullScale/explorer.jpg" thumb="images/thumbs/explorer.jpg" popup="images/popups/explorer.jpg" width="556" height="720">Die US-Sonde Explorer 1 vor dem Start.</img>
+		<img loc="images/fullScale/gagarin.jpg" thumb="images/thumbs/gagarin.jpg" popup="images/popups/gagarin.jpg" width="640" height="480">Juri Gagarin, der erste Mensch im All.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="410" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="560" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="200" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="390" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="205" width="110" height="160" loc="sputnik_1.jpg"/>
+	</infoScreen>
+
+</config>

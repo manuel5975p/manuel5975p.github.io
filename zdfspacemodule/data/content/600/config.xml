@@ -1,0 +1,33 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Jupiter</title>
+	
+	<speaker lo="speaker/high/jupiter.mp3" hi="speaker/high/jupiter.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/jupiter.jpg" thumb="images/thumbs/jupiter.jpg" popup="images/popups/jupiter.jpg" width="1000" height="942">Voyager-1-Bild des Jupiter.</img>
+		<img loc="images/fullScale/jupiterio.jpg" thumb="images/thumbs/jupiterio.jpg" popup="images/popups/jupiterio.jpg" width="999" height="959">Der Mond Io „schwebt“ vor dem gigantischen Gasriesen.</img>
+		<img loc="images/fullScale/fleck.jpg" thumb="images/thumbs/fleck.jpg" popup="images/popups/fleck.jpg" width="865" height="692">Der Große Rote Fleck – aufgenommen von Voyager 1.</img>
+		<img loc="images/fullScale/halbjupiter.jpg" thumb="images/thumbs/halbjupiter.jpg" popup="images/popups/halbjupiter.jpg" width="600" height="992">Der Jupiter als „Halbmond“.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="400" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="510" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="320" width="200" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="440" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="325" width="110" height="96" loc="jupiter_1.jpg"/>
+	</infoScreen>
+
+</config>

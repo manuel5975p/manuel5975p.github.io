@@ -1,0 +1,40 @@
+<config>
+	<swf loc="ship.swf" name="ship">
+		<id name="ship_start" volume="200" />
+		<id name="ship_stop" volume="200" />
+		<id name="ship_fly" volume="200" />
+		<id name="ship" volume="200" />
+	</swf>
+	<swf loc="canvas.swf" name="canvas">
+		<id name="canvas_open" volume="100" />
+		<id name="canvas_close" volume="100" />
+	</swf>
+	<swf loc="hardware.swf" name="hardware">
+		<id name="arcing" volume="10" />
+		<id name="alert" volume="100" />
+		<id name="clipboard_move" volume="100" />
+		<id name="projector_loop" volume="10" />
+		<id name="starmap" volume="200" />
+		<id name="switch" volume="100" />
+		<id name="infoSystem_open" volume="100" />
+		<id name="infoSystem_close" volume="100" />
+	</swf>
+	<swf loc="tv.swf" name="tv">
+		<id name="tv_on" volume="50" />
+		<id name="tv_off" volume="100" />
+	</swf>
+	<swf loc="checklist.swf" name="checklist">
+		<id name="checklist_check" volume="100" />
+		<id name="checklist_stamp" volume="100" />
+	</swf>
+	<swf loc="shipEffects.swf" name="shipEffects">
+		<id name="shipEffect_1" volume="20"/>
+		<id name="shipEffect_2" volume="20" />
+		<id name="shipEffect_3" volume="100" />
+		<id name="shipEffect_4" volume="100" />
+		<id name="shipEffect_5" volume="5" />
+	</swf>
+	<swf loc="bgSound.swf" name="bgSound">
+		<id name="bgSound" volume="30"/>
+	</swf>
+</config>

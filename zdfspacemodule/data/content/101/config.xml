@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>SOHO</title>
+	
+	<speaker lo="speaker/high/soho.mp3" hi="speaker/high/soho.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/soho.jpg" thumb="images/thumbs/soho.jpg" popup="images/popups/soho.jpg" width="941" height="1159">SOHO vor dem Start.</img>
+		<img loc="images/fullScale/sohografik.jpg" thumb="images/thumbs/sohografik.jpg" popup="images/popups/sohografik.jpg" width="1280" height="879">Grafik: SOHO vor der Sonne.</img>
+		<img loc="images/fullScale/fotosphaere.jpg" thumb="images/thumbs/fotosphaere.jpg" popup="images/popups/fotosphaere.jpg" width="512" height="512">Das Bild zeigt die Photosphäre mit den Sonnenflecken.</img>
+		<img loc="images/fullScale/sonneblau.jpg" thumb="images/thumbs/sonneblau.jpg" popup="images/popups/sonneblau.jpg" width="512" height="512">Das Bild schoss das Extreme ultraviolet Imaging Telescope (EIT) an Bord von SOHO.</img>
+		<img loc="images/fullScale/temperatur.jpg" thumb="images/thumbs/temperatur.jpg" popup="images/popups/temperatur.jpg" width="1024" height="1024">Die Temperaturen auf der Sonne: Die hellen Zonen sind sehr heiß, die dunklen kühler.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="150" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="420" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="200" loc="text1.txt"/>
+		<html x="140" y="245" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="385" id="s_ornament"/>
+		<img x="22" y="250" width="110" height="106" loc="sonnetotal_1.jpg"/>
+	</infoScreen>
+
+</config>

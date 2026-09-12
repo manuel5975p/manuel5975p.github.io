@@ -1,0 +1,32 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Baikonur</title>
+	
+	<speaker lo="speaker/high/baikonur.mp3" hi="speaker/high/baikonur.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/proton.jpg" thumb="images/thumbs/proton.jpg" popup="images/popups/proton.jpg" width="640" height="480">Transport einer Proton-Rakete in Baikonur.</img>
+		<img loc="images/fullScale/protonstart.jpg" thumb="images/thumbs/protonstart.jpg" popup="images/popups/protonstart.jpg" width="678" height="1024">Start einer Proton-Rakete.</img>
+		<img loc="images/fullScale/sojusmontage.jpg" thumb="images/thumbs/sojusmontage.jpg" popup="images/popups/sojusmontage.jpg" width="669" height="1024">Sojus-Kapsel in einer Halle des Komplexes.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_17_l.swf" hi="videos/high/041216_sonnensystem_17_h.swf" thumb="videos/thumbs/041216_sonnensystem_17.jpg" stopSpeaker="true" volume="20">Start einer Sojus-Rakete</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="250" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="290" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="270" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="390" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="275" width="110" height="84" loc="proton_1.jpg"/>
+	</infoScreen>
+
+</config>

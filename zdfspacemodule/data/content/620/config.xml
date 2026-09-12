@@ -1,0 +1,33 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Europa</title>
+	
+	<speaker lo="speaker/high/europa.mp3" hi="speaker/high/europa.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/europatotal.jpg" thumb="images/thumbs/europatotal.jpg" popup="images/popups/europatotal.jpg" width="768" height="512">Im Visier der Forscher: Der Jupiter-Mond Europa.</img>
+		<img loc="images/fullScale/europa.jpg" thumb="images/thumbs/europa.jpg" popup="images/popups/europa.jpg" width="704" height="680">Voyager-2-Bild: Europas rissige Eis-Kruste.</img>
+		<img loc="images/fullScale/europanah.jpg" thumb="images/thumbs/europanah.jpg" popup="images/popups/europanah.jpg" width="849" height="660">Unter der Oberfläche wird ein Ozean vermutet. Die Nahaufnahme schoss Galileo.</img>
+		<img loc="images/fullScale/conamara.jpg" thumb="images/thumbs/conamara.jpg" popup="images/popups/conamara.jpg" width="720" height="534">Farben und Formen in der Conamara-Region des Mondes</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="180" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="210" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="180" loc="text1.txt"/>
+		<html x="140" y="215" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="350" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="220" width="110" height="106" loc="europa_1.jpg"/>
+	</infoScreen>
+
+</config>

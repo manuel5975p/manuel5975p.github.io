@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Mars</title>
+	
+	<speaker lo="speaker/high/mars.mp3" hi="speaker/high/mars.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/hubblemars.jpg" thumb="images/thumbs/hubblemars.jpg" popup="images/popups/hubblemars.jpg" width="500" height="400">Dieses Bild schoss Hubble 2003 - bei der größten Annährung an die Erde seit 60.000 Jahren.</img>
+		<img loc="images/fullScale/nordpol.jpg" thumb="images/thumbs/nordpol.jpg" popup="images/popups/nordpol.jpg" width="415" height="400">Der Nordpol des Roten Planeten.</img>
+		<img loc="images/fullScale/canyon.jpg" thumb="images/thumbs/canyon.jpg" popup="images/popups/canyon.jpg" width="400" height="400">Auf diesem Foto ist der riesige Canyon Valles Marineris gut zu erkennen.</img>
+		<img loc="images/fullScale/olympus.jpg" thumb="images/thumbs/olympus.jpg" popup="images/popups/olympus.jpg" width="1024" height="768">Olympus Mons ist mit 27 Kilometern Höhe der größte Vulkan im Sonnensystem.</img>
+		<img loc="images/fullScale/sand.jpg" thumb="images/thumbs/sand.jpg" popup="images/popups/sand.jpg" width="500" height="367">Sand-Skulpturen auf dem Mars. Das Bild schoss Mars Express.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="660" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="760" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="550" loc="text1.txt"/>
+		<html x="140" y="450" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="570" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="455" width="110" height="86" loc="hubble-mars_1.jpg"/>
+	</infoScreen>
+
+</config>

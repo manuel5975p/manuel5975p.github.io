@@ -1,0 +1,33 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Uranus</title>
+	
+	<speaker lo="speaker/high/uranus.mp3" hi="speaker/high/uranus.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/uranushubble.jpg" thumb="images/thumbs/uranushubble.jpg" popup="images/popups/uranushubble.jpg" width="300" height="300">Der Uranus – fotografiert von Hubble.</img>
+		<img loc="images/fullScale/uranus.jpg" thumb="images/thumbs/uranus.jpg" popup="images/popups/uranus.jpg" width="828" height="1024">Voyager-2-Foto des Planeten von 1986.</img>
+		<img loc="images/fullScale/ringe.jpg" thumb="images/thumbs/ringe.jpg" popup="images/popups/ringe.jpg" width="450" height="600">Das Falschfarben-Bild zeigt die Ringe und Monde des Planeten.</img>
+		<img loc="images/fullScale/titania.jpg" thumb="images/thumbs/titania.jpg" popup="images/popups/titania.jpg" width="700" height="700">Der Uranus-Mond Titania.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="410" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="500" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="140" y="390" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="530" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="395" width="110" height="110" loc="uranushubble_1.jpg"/>
+	</infoScreen>
+
+</config>

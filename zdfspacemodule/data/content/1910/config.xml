@@ -1,0 +1,35 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Asteroid</title>
+	
+	<speaker lo="speaker/high/asteroiden.mp3" hi="speaker/high/asteroiden.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/gaspra.jpg" thumb="images/thumbs/gaspra.jpg" popup="images/popups/gaspra.jpg" width="1000" height="1000">Der 19 Kilometer lange Asteroid Gaspra – fotografiert von Galileo.</img>
+		<img loc="images/fullScale/vergleich.jpg" thumb="images/thumbs/vergleich.jpg" popup="images/popups/vergleich.jpg" width="640" height="432">Größenvergleich: Die Asteroiden Mathilde (links), Gaspra (mitte) und Ida (rechts)</img>
+		<img loc="images/fullScale/ida.jpg" thumb="images/thumbs/ida.jpg" popup="images/popups/ida.jpg" width="887" height="900">Der etwa 52 Kilometer lange Asteroid Ida</img>
+		<img loc="images/fullScale/near.jpg" thumb="images/thumbs/near.jpg" popup="images/popups/near.jpg" width="512" height="361">Grafik: Die Asteroiden-Sonde NEAR</img>
+		<img loc="images/fullScale/eroslandung.jpg" thumb="images/thumbs/eroslandung.jpg" popup="images/popups/eroslandung.jpg" width="1100" height="825">Der Asteroid Eros. Der Pfeil markiert den NEAR-Landepunkt.</img>
+		<img loc="images/fullScale/auferos.jpg" thumb="images/thumbs/auferos.jpg" popup="images/popups/auferos.jpg" width="375" height="468">Nahaufnahme der gelandeten Sonde NEAR</img>
+	</images>
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="670" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="700" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="500" loc="text1.txt"/>
+		<html x="140" y="395" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="510" id="s_ornament"/>
+		<img rpc="gotoImage,this,2" x="22" y="400" width="110" height="78" loc="ida_1.jpg"/>
+	</infoScreen>
+
+</config>

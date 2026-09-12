@@ -1,0 +1,36 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Spirit und Opportunity</title>
+	
+	<speaker lo="speaker/high/spirit_und_opportunity.mp3" hi="speaker/high/spirit_und_opportunity.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/rover.jpg" thumb="images/thumbs/rover.jpg" popup="images/popups/rover.jpg" width="1280" height="1024">Grafik: Einer der beiden Mars Exploration Rover.</img>
+		<img loc="images/fullScale/spiritplattform.jpg" thumb="images/thumbs/spiritplattform.jpg" popup="images/popups/spiritplattform.jpg" width="500" height="353">Die Landeplattform von Spirit. Der Rover schoss das Bild kurz nach verlassen des Landepunktes.</img>
+		<img loc="images/fullScale/marsboden.jpg" thumb="images/thumbs/marsboden.jpg" popup="images/popups/marsboden.jpg" width="1016" height="1021">Runde Körner im Mars-Sand. Das Bild schoss eine Mikroskop-Kamera an Bord von Opportunity.</img>
+		<img loc="images/fullScale/meridiani.jpg" thumb="images/thumbs/meridiani.jpg" popup="images/popups/meridiani.jpg" width="500" height="400">Eines der ersten Opportunity-Bilder aus der Meridiani-Ebene.</img>
+		<img loc="images/fullScale/abdruck.jpg" thumb="images/thumbs/abdruck.jpg" popup="images/popups/abdruck.jpg" width="540" height="540">Diese „Signatur“ im Felsen „Ebenezer“ haben die Instrumenten von Spirit hinterlassen.</img>
+		<img loc="images/fullScale/wopmay.jpg" thumb="images/thumbs/wopmay.jpg" popup="images/popups/wopmay.jpg" width="540" height="537">Die Wopmay-Felsformation – fotografiert von Opportunity.</img>
+		<img loc="images/fullScale/clovis.jpg" thumb="images/thumbs/clovis.jpg" popup="images/popups/clovis.jpg" width="540" height="540">Die Rover hinterlassen Spuren: Spirit hat in den Felsen Clovis ein 9 Millimeter tiefes Loch gebohrt.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_13_l.swf" hi="videos/high/041216_sonnensystem_13_h.swf" thumb="videos/thumbs/041216_sonnensystem_13.jpg">Landung des Mars-Rovers Spirit</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="500" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="515" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="220" loc="text1.txt"/>
+		<html x="140" y="240" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="350" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="245" width="110" height="86" loc="rover_1.jpg"/>
+		</infoScreen>
+
+</config>

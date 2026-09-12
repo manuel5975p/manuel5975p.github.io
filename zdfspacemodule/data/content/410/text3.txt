@@ -1,0 +1,36 @@
+<p class='headline'>Mond
+
+
+</p>
+<p>
+<li>Durchmesser: 3462,8 Kilometer 
+</li>
+<li>Ein Mond-Tag dauert 655,72 Stunden
+</li>
+<li>Der Kern (etwa 700 km Durchmesser) besteht aus fester eisenhaltiger Materie. Umgeben wir er von einem Mantel aus dichtem Gestein und einer nur etwa 100 Kilometer dünnen Kruste.
+</li>
+<li>Der Mond umläuft die Erde in 27,32 Tagen. Dabei wendet er der Erde immer dieselbe Seite zu.
+</li>
+<li>Die Sonne beleuchtet immer eine Hälfte des Mondes. Je nach Stand der Sonne in Relation zur Erde sehen wir diese manchmal komplett (Vollmond), manchmal nur zum Teil (Halbmond). Von einem Vollmond zum nächsten vergehen etwa 29,5 Tage (Monat).
+</li>
+<li>Mittlere Entfernung zur Erde: 384.400 Kilometer
+</li>
+<li>Der Mond hat keine Plattentektonik und keine aktiven Vulkane mehr. Die Oberfläche ist grau und staubig. Die vielen Krater stammen von Meteoriteneinschlägen.
+</li>
+<li>Die Temperatur auf der Oberfläche variiert zwischen  -233°C und +123°C. Die Schwankungen sind so hoch, weil es keine schützende Atmosphäre gibt.
+</li>
+<li>Über 70 Raumfahrzeuge haben bis heute den Mond besucht. Anfang der 60er Jahre erreichten die US-Ranger-Sonden den Trabanten, sechs Surveyor-Sonden landeten etwas später sogar. Im Rahmen des Luna-Programms flog die UdSSR zwischen 1958 und 1976 45 Missionen zum Mond. 17 davon waren erfolgreich. Lunik 2 schlug 1959 als erste Sonde überhaupt auf dem Mond auf .
+</li>
+<li>1998 fand die Sonde Lunar Prospector Wassereis an den Polen des Mondes. Sie stammen offenbar von Kometeneinschlägen. Die im September 2003 gestartete ESA-Sonde SMART-1 untersucht derzeit den Mond auf Wassereis. Dabei nimmt sie vor allem den Südpol und die Krater eines Berges unter die Lupe. 
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die <a href="asfunction:gotoContent,this,411">Mondlandung</a>
+</li>
+</p>

@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Mond</title>
+	
+	<speaker lo="speaker/high/erdmond.mp3" hi="speaker/high/erdmond.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/erdmond.jpg" thumb="images/thumbs/erdmond.jpg" popup="images/popups/erdmond.jpg" width="639" height="435">Der Mond ist der einzige natürliche Begleiter der Erde.</img>
+		<img loc="images/fullScale/shuttlemond.jpg" thumb="images/thumbs/shuttlemond.jpg" popup="images/popups/shuttlemond.jpg" width="500" height="400">1998 wurde dieses Bild vom Space Shuttle Discovery aus aufgenommen.</img>
+		<img loc="images/fullScale/columbiamond.jpg" thumb="images/thumbs/columbiamond.jpg" popup="images/popups/columbiamond.jpg" width="500" height="400">Mondaufgang über der Erde 2003 – fotografiert von der Columbia aus</img>
+		<img loc="images/fullScale/mondoberflaeche.jpg" thumb="images/thumbs/mondoberflaeche.jpg" popup="images/popups/mondoberflaeche.jpg" width="450" height="350">Einschläge, Furchen und Krater prägen die Oberfläche des Mondes.</img>
+		<img loc="images/fullScale/apollomond.jpg" thumb="images/thumbs/apollomond.jpg" popup="images/popups/apollomond.jpg" width="640" height="640">Das Foto schossen Mitglieder der Apollo-17-Mission 1972.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="620" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="700" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="270" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="410" id="s_ornament"/>
+		<img rpc="gotoImage,this,4" x="22" y="275" width="110" height="110" loc="apollomond_1.jpg"/>
+	</infoScreen>
+
+</config>

@@ -1,0 +1,10 @@
+<p class='headline'>Magellan
+</p>
+<p>
+
+
+Ein großes Problem, wenn man die Venus erforschen will, ist die dicke Wolkendecke. Wie soll man ein Bild von den Landschaften da unten bekommen, wenn man weder aus dem Orbit fotografieren, noch mit Robotern auf der Oberfläche landen kann?
+Die US-Sonde Magellan hat es dennoch geschafft, indem sie ein Radargerät benutzt hat, das eigentlich für Erdbeobachtungssatelliten entwickelt worden war.
+Mit dem Gerät hat die Sonde die Venus-Oberfläche fast vollständig abgetastet. Seitdem haben wir ein ziemlich klares Bild von den zigtausend Vulkanen und Lavakanälen.
+Magellan war außerdem die erste interplanetare Sonde überhaupt, die von einem Space Shuttle und nicht von einer Rakete ins All gebracht wurde.
+</p>

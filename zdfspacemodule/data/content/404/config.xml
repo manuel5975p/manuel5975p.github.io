@@ -1,0 +1,38 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>ISS</title>
+	
+	<speaker lo="speaker/high/iss.mp3" hi="speaker/high/iss.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/ISSaktuell.jpg" thumb="images/thumbs/ISSaktuell.jpg" popup="images/popups/ISSaktuell.jpg" width="640" height="480">Grafik: So sieht die Raumstation Anfang 2005 aus.</img>
+		<img loc="images/fullScale/ISS2002.jpg" thumb="images/thumbs/ISS2002.jpg" popup="images/popups/ISS2002.jpg" width="639" height="638">Die ISS – fotografiert 2002 vom Shuttle Endeavour aus.</img>
+		<img loc="images/fullScale/issblick.jpg" thumb="images/thumbs/issblick.jpg" popup="images/popups/issblick.jpg" width="437" height="640">Astronautin Susan J. Helms sieht 2001 durch das Fenster des US-Labormoduls Destiny.</img>
+		<img loc="images/fullScale/sojusiss.jpg" thumb="images/thumbs/sojusiss.jpg" popup="images/popups/sojusiss.jpg" width="639" height="435">Eine angedockte Sojus-Kapsel</img>
+		<img loc="images/fullScale/ISS2001.jpg" thumb="images/thumbs/ISS2001.jpg" popup="images/popups/ISS2001.jpg" width="639" height="639">Die Discovery-Besatzung schoss dieses Bild 2001.</img>
+		<img loc="images/fullScale/spacewalk.jpg" thumb="images/thumbs/spacewalk.jpg" popup="images/popups/spacewalk.jpg" width="639" height="435">Astronaut Piers J. Sellers im Außeneinsatz im Oktober 2002.</img>
+		<img loc="images/fullScale/endeavour.jpg" thumb="images/thumbs/endeavour.jpg" popup="images/popups/endeavour.jpg" width="639" height="435">Das Shuttle Endeavour verlässt die ISS im Dezember 2001.</img>
+		<img loc="images/fullScale/ATV.jpg" thumb="images/thumbs/ATV.jpg" popup="images/popups/ATV.jpg" width="1280" height="977">Grafik: Ein ATV nähert sich der fertigen Raumstation.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_7_l.swf" hi="videos/high/041216_sonnensystem_7_h.swf" thumb="videos/thumbs/041216_sonnensystem_7.jpg" volume="60">Die fertige ISS (Simulation)</vid>
+		<vid lo="videos/low/041216_sonnensystem_9_l.swf" hi="videos/high/041216_sonnensystem_9_h.swf" thumb="videos/thumbs/041216_sonnensystem_9.jpg">Montagearbeiten an der ISS</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="410" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="590" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		<html x="160" y="245" width="130" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="390" id="s_ornament"/>
+		<img rpc="gotoImage,this,0" x="22" y="250" width="130" height="98" loc="ISSaktuell_1.jpg"/>
+	</infoScreen>
+
+</config>

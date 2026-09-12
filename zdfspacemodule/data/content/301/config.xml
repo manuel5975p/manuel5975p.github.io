@@ -1,0 +1,33 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Magellan</title>
+	
+	<speaker lo="speaker/high/magellan.mp3" hi="speaker/high/magellan.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/3d.jpg" thumb="images/thumbs/3d.jpg" popup="images/popups/3d.jpg" width="640" height="480">3-D-Ansicht eines Teils des Hochlandes Ishtar Terra.</img>
+		<img loc="images/fullScale/venusmagellan.jpg" thumb="images/thumbs/venusmagellan.jpg" popup="images/popups/venusmagellan.jpg" width="1024" height="1024">Mit Hilfe der Magellan-Daten hat die NASA dieses Oberflächenbild konstruiert.</img>
+		<img loc="images/fullScale/venusost.jpg" thumb="images/thumbs/venusost.jpg" popup="images/popups/venusost.jpg" width="267" height="256">Magellan-Bild von der Osthälfte der Venus.</img>
+		<img loc="images/fullScale/sifmons.jpg" thumb="images/thumbs/sifmons.jpg" popup="images/popups/sifmons.jpg" width="640" height="480">3-D-Ansicht des Vulkans Sif Mons.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="200" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="360" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="300" loc="text1.txt"/>
+		<html x="140" y="290" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="430" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="295" width="110" height="110" loc="venusmagellan_1.jpg"/>
+	</infoScreen>
+
+</config>

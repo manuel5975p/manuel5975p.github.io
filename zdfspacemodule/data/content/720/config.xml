@@ -1,0 +1,35 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Cassini-Huygens</title>
+	
+	<speaker lo="speaker/high/cassini_huygens.mp3" hi="speaker/high/cassini_huygens.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/startcassini.jpg" thumb="images/thumbs/startcassini.jpg" popup="images/popups/startcassini.jpg" width="1280" height="854">Start der Doppelsonde Cassini-Huygens mit einer Titan-Rakete.</img>
+		<img loc="images/fullScale/ringeinfarbe.jpg" thumb="images/thumbs/ringeinfarbe.jpg" popup="images/popups/ringeinfarbe.jpg" width="1280" height="884">Ultraviolett-Bild der Ringe: Die roten Bereiche sind eher „staubig“, die blauen „eisig“.</img>
+		<img loc="images/fullScale/trennung.jpg" thumb="images/thumbs/trennung.jpg" popup="images/popups/trennung.jpg" width="724" height="1024">Grafik: Cassini und Huygens trennen sich am 25.12.2004.</img>
+		<img loc="images/fullScale/huygenssaturn.jpg" thumb="images/thumbs/huygenssaturn.jpg" popup="images/popups/huygenssaturn.jpg" width="729" height="1024">Grafik: Die ESA-Sonde Huygens vor der Landung auf Titan.</img>
+		<img loc="images/fullScale/huygenstitan.jpg" thumb="images/thumbs/huygenstitan.jpg" popup="images/popups/huygenstitan.jpg" width="905" height="1024">Grafik: Huygens über dem Mond Titan.</img>
+		<img loc="images/fullScale/fallschirm.jpg" thumb="images/thumbs/fallschirm.jpg" popup="images/popups/fallschirm.jpg" width="400" height="268">Grafik: Huygens in der Atmosphäre</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_1_l.swf" hi="videos/high/041216_sonnensystem_1_h.swf" thumb="videos/thumbs/041216_sonnensystem_1.jpg">Das Einfädeln der Sonde Cassini-Huygens</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="250" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="340" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="400" loc="text1.txt"/>
+		
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="410" id="s_ornament"/>
+		
+	</infoScreen>
+
+</config>

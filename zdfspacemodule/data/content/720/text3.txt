@@ -1,0 +1,26 @@
+<p class='headline'>Doppelsonde Cassini-Huygens
+
+
+</p>
+<p>
+<li>Gewicht: 5575 Kilogramm
+</li>
+<li>Länge: 6,7 Meter
+</li>
+<li>Start am 15.10.1997 in Cape Canaveral
+</li>
+<li>Einfädeln in die Saturn-Umlaufbahn am 1.7.2004
+</li>
+<li>Beteiligte Raumfahrtbehörden: NASA, ESA, ASI (Italien)
+</li>
+<li>An Bord von "Cassini" sind zwölf, an Bord des 2,7 Meter breiten "Huygens" sechs wissenschaftliche Geräte. 
+</li>
+<li>Untersucht werden damit das Ringsystem, die Monde und die Magnetosphäre. 
+</li>
+<li>Nach Abtrennung von "Cassini" landete die Sonde "Huygens" im Januar 2005 erfolgreich auf dem Mond Titan und lieferte wertvolle Daten. 
+</li>
+<li>Die Mission kostet nach ESA-Angaben etwa 2,1 Milliarden Euro.
+</li>
+<li>Historische Sonden: Pioneer 11 (1979); Voyager 1 und Voyager 2 (1980/1981)
+</li>
+</p>

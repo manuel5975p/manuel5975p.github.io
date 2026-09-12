@@ -1,0 +1,22 @@
+<p class='headline'>Galileo
+
+
+</p>
+<p>
+<li>Die NASA-Sonde Galileo wurde im Oktober 1989 vom Space Shuttle Atlantis auf den Weg gebracht. Sie erreichte Jupiter im Dezember 1995.
+</li>
+<li>Galileo wiegte 2223 Kilogramm und war 5,3 Meter hoch.
+</li>
+<li>Weil sich die Hauptantenne nicht vollständig entfaltete, konnten nur 70 Prozent der gesammelten Daten zur Erde übertragen werden.
+</li>
+<li>Galileo war die erste Sonde, die an einem Asteroiden vorbeiflog. 1991 passierte sie Gaspra, 1993 Ida.
+</li>
+<li>Die in die Jupiter-Atmosphäre abgesetzte Kapsel überlebte 57 Minuten lang. Die acht Instrumente fanden heraus, dass  Dichte und Temperatur wesentlich höher waren als erwartet. Die Kapsel wog 337 Kilogramm.
+</li>
+<li>Galileo selbst verdanken wir das meiste, was wir über die galileischen Monde wissen. 
+</li>
+<li>Insgesamt hat die Sonde 4,6 Milliarden Kilometer zurückgelegt und den Jupiter 34 mal umrundet.
+</li>
+<li>Eine andere Sonde, die 1990 gestartete Ulysses, untersuchte im Vorbeiflug das Magnetfeld des Jupiter. Danach flog sie zur Sonne, dem eigentlichen Ziel, weiter. 
+</li>
+</p>

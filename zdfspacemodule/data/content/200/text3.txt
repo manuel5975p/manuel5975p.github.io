@@ -1,0 +1,34 @@
+<p class='headline'>Merkur
+
+
+</p>
+<p>
+<li>Durchmesser: 4878 Kilometer (die Erde ist etwa zweieinhalb mal so groß)
+</li>
+<li>Der Planet hat einen etwa 1900 Kilometer dicken Eisenkern (70 % er Masse). Der Mantel ist nur 500 bis 600 Kilometer dick.
+</li>
+<li>Die Rotation ist sehr langsam. Ein Merkur-Tag dauert 58 Erdentage und 16 Stunden. Seine Drehachse ist fast senkrecht.
+</li>
+<li>Merkur umläuft die Sonne in 88 Tagen.
+</li>
+<li>Mittlere Entfernung zur Sonne: 57,9 Millionen Kilometer. Die Entfernung schwankt aber um 24 Millionen Kilometer.
+</li>
+<li>Die Oberfläche ähnelt sehr der des Erdmondes: Sie ist mit Kratern übersät. Möglicherweise gibt es in einigen Kratern an den Polen Wassereis.
+</li>
+<li>Weil der Planet praktisch keine Atmosphäre hat, variiert die Temperatur auf der Oberfläche zwischen -183 °C und +467°C. 
+</li>
+<li>Merkur hat keine Monde. 
+</li>
+<li>Die bisher einzige Merkur-Sonde war Mariner 10. Derzeit ist die US-Sonde Messenger unterwegs. Sie wird den Planeten 2011 erreichen.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die Sonde <a href="asfunction:gotoContent,this,201">Mariner 10</a> 
+</li>
+</p>

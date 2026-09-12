@@ -1,0 +1,37 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Komet</title>
+	
+	<speaker lo="speaker/high/komet.mp3" hi="speaker/high/komet.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/halebob.jpg" thumb="images/thumbs/halebob.jpg" popup="images/popups/halebob.jpg" width="910" height="610">Der Komet Hale-Bob.</img>
+		<img loc="images/fullScale/neat.jpg" thumb="images/thumbs/neat.jpg" popup="images/popups/neat.jpg" width="1111" height="1024">Farbenspektakel: Der Komet Neat.</img>
+		<img loc="images/fullScale/koma.jpg" thumb="images/thumbs/koma.jpg" popup="images/popups/koma.jpg" width="900" height="486">Das Hubble-Bild zeigt die innere Koma des Kometen Hyakutake</img>
+		<img loc="images/fullScale/halley.jpg" thumb="images/thumbs/halley.jpg" popup="images/popups/halley.jpg" width="819" height="1024">Der Kern des Kometen Halley.</img>
+		<img loc="images/fullScale/deepimpact.jpg" thumb="images/thumbs/deepimpact.jpg" popup="images/popups/deepimpact.jpg" width="480" height="722">Die US-Kometen-Sonde Deep Impact vor dem Start.</img>
+		<img loc="images/fullScale/rosetta1.jpg" thumb="images/thumbs/rosetta1.jpg" popup="images/popups/rosetta1.jpg" width="886" height="1024">Die ESA-Sonde Rosetta vor dem Start.</img>
+		<img loc="images/fullScale/philae.jpg" thumb="images/thumbs/philae.jpg" popup="images/popups/philae.jpg" width="1280" height="960">Grafik: Philae, kurz vor der Landung auf Tschurjumow-Gerasimenko.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_10_l.swf" hi="videos/high/041216_sonnensystem_10_h.swf" thumb="videos/thumbs/041216_sonnensystem_10.jpg">Philae landet auf dem Kometen</vid>
+		<vid lo="videos/low/041216_sonnensystem_11_l.swf" hi="videos/high/041216_sonnensystem_11_h.swf" thumb="videos/thumbs/041216_sonnensystem_11.jpg">Rosetta umkreist den Kometen</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="810" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="870" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="500" loc="text1.txt"/>
+		<html x="140" y="490" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="620" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="495" width="110" height="101" loc="neat_1.jpg"/>
+	</infoScreen>
+
+</config>

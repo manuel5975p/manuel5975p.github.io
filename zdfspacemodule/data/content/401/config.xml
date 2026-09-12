@@ -1,0 +1,35 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Cape Canaveral</title>
+	
+	<speaker lo="speaker/high/cape_canaveral.mp3" hi="speaker/high/cape_canaveral.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/canaveralluft.jpg" thumb="images/thumbs/canaveralluft.jpg" popup="images/popups/canaveralluft.jpg" width="640" height="425">Das Kennedy Space Center aus der Luft.</img>
+		<img loc="images/fullScale/canaveraliss.jpg" thumb="images/thumbs/canaveraliss.jpg" popup="images/popups/canaveraliss.jpg" width="639" height="435">Dieses Foto wurde von der Raumstation ISS aus aufgenommen.</img>
+		<img loc="images/fullScale/startrampe.jpg" thumb="images/thumbs/startrampe.jpg" popup="images/popups/startrampe.jpg" width="640" height="480">Discovery auf der Startrampe in Cape Canaveral.</img>
+		<img loc="images/fullScale/landung.jpg" thumb="images/thumbs/landung.jpg" popup="images/popups/landung.jpg" width="640" height="480">Landung der Columbia im Jahr 1999.</img>
+		<img loc="images/fullScale/sumpf.jpg" thumb="images/thumbs/sumpf.jpg" popup="images/popups/sumpf.jpg" width="640" height="480">Die Discovery landet. Im Hintergrund das Sumpfland von Cape Canaveral.</img>
+		<img loc="images/fullScale/saturnrollout.jpg" thumb="images/thumbs/saturnrollout.jpg" popup="images/popups/saturnrollout.jpg" width="511" height="640">Rollout einer Saturn V.</img>
+	</images>	
+	
+	<videos>
+		<vid lo="videos/low/041216_sonnensystem_4_l.swf" hi="videos/high/041216_sonnensystem_4_h.swf" thumb="videos/thumbs/041216_sonnensystem_4.jpg" volume="20">Start eines Space Shuttles</vid>
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="310" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="350" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="200" loc="text1.txt"/>
+		<html x="140" y="245" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="360" id="s_ornament"/>
+		<img rpc="gotoImage,this,4" x="22" y="250" width="110" height="80" loc="sumpf_1.jpg"/>
+	</infoScreen>
+
+</config>

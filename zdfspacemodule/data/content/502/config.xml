@@ -1,0 +1,33 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Pathfinder</title>
+	
+	<speaker lo="speaker/high/pathfinder.mp3" hi="speaker/high/pathfinder.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/pathfindervorstart.jpg" thumb="images/thumbs/pathfindervorstart.jpg" popup="images/popups/pathfindervorstart.jpg" width="640" height="437">Die Pathfinder-Sonde vor dem Start</img>
+		<img loc="images/fullScale/donut.jpg" thumb="images/thumbs/donut.jpg" popup="images/popups/donut.jpg" width="540" height="540">Panorama-Bild: Pathfinder und – in einiger Entfernung – der Rover Sojourner</img>
+		<img loc="images/fullScale/airbag.jpg" thumb="images/thumbs/airbag.jpg" popup="images/popups/airbag.jpg" width="342" height="256">Nahaufnahme von einem der Luftsäcke nach der Landung</img>
+		<img loc="images/fullScale/roadrunner.jpg" thumb="images/thumbs/roadrunner.jpg" popup="images/popups/roadrunner.jpg" width="510" height="385">Die „Roadrunner Flats“ östlich des Landeplatzes</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="320" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="340" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="310" loc="text1.txt"/>
+		<html x="140" y="260" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="400" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="265" width="110" height="109" loc="donut_1.jpg"/>
+	</infoScreen>
+
+</config>

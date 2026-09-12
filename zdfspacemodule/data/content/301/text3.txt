@@ -1,0 +1,14 @@
+<p class='headline'>Magellan
+
+
+</p>
+<p>
+<li>Die Sonde wurde im Mai 1989 vom Space Shuttle Atlantis ins All gebracht. Sie erreichte die Venus im August 1990. Nach dem Ende der Mission im Oktober 1994 verglühte Magellan in der Venus-Atmosphäre.
+</li>
+<li>Die Sonde war 4,6 Meter lang und 3460 Kilo schwer. Sie wurde zum Teil aus nicht verwendeten Ersatzteilen für andere Missionen gebaut. Die Antenne zum Beispiel stammt von den Voyager-Sonden, der Bordcomputer von Galileo.
+</li>
+<li>Magellan näherte sich dem Planeten bis auf 243 Kilometer und tastete die Oberfläche mit seinem Radar zu 98 Prozent ab. Aus den Daten konnten erstmals 3D-Ansichten konstruiert werden. Die Sonde untersuchte auch das Gravitationsfeld der Venus.
+</li>
+<li>Die Sonde fand keine Hinweise auf Wasser und auch nicht auf eine Plattentektonik, wie sie die Erde hat. 
+</li>
+</p>

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel – graphics libraries in C</title>
+<meta name="description" content="Graphics libraries in C: RayGPU, WGVK, Simple WGSL and SigilVG. With RayGPU demos that run in the browser.">
+<link rel="canonical" href="https://manuel5975p.github.io/">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Manuel – graphics libraries in C">
+<meta property="og:description" content="RayGPU, WGVK, Simple WGSL and SigilVG. With RayGPU demos that run in the browser.">
+<meta property="og:url" content="https://manuel5975p.github.io/">
+<meta property="og:image" content="https://manuel5975p.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:400 800;font-stretch:100% 125%;font-display:swap}
+@font-face{font-family:"Victor Mono";src:url(fonts/victor-mono.woff2) format("woff2");font-display:swap}
+:root{
+  color-scheme:light dark;
+  --bg:#f5f6f8; --ink:#11131c; --soft:#555b6e; --line:#d9dce4; --card:#fff; --link:#1d53d6; --ring:var(--link);
+  --tile:#11131c; --tile-ink:#e9ebf2; --tile-soft:#9aa1b5; --tile-line:#2a2e3e;
+  --sans:Archivo,system-ui,"Segoe UI",Roboto,sans-serif; --mono:"Victor Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0c12;--ink:#eceef5;--soft:#a0a7ba;--line:#262a39;--card:#141722;--link:#8db0ff;--tile:#141722}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+p{text-wrap:pretty}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--sans)}
+.nb{white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-stretch:125%;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:1.7rem;font-weight:700;letter-spacing:-.01em}
+.top{display:flex;align-items:center;gap:12px;padding:20px 0}
+.top img{width:36px;height:36px;display:block}
+.top b{font-stretch:125%;font-weight:700}
+.top nav{margin-left:auto;display:flex;gap:22px}
+.top nav a,footer a{color:inherit}
+.intro{padding:34px 0 30px;display:grid;grid-template-columns:1.25fr 1fr;gap:20px 48px;align-items:end}
+h1{font-size:clamp(2.3rem,5.2vw,4rem);font-weight:750;letter-spacing:-.022em;line-height:1.02}
+.intro p{margin:0;color:var(--soft);font-size:1.08rem;max-width:34em}
+
+/* the strip: shader on the left, picture on the right */
+.strip{--ring:#28a8ff;background:var(--tile);color:var(--tile-ink);border-radius:18px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr)}
+.code{order:-1;display:flex;flex-direction:column;border-right:1px solid var(--tile-line);min-width:0}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:14px 16px 0;min-height:48px}
+.off{visibility:hidden}
+#show,.tabs.bare{display:none}
+.strip button{font:500 .88rem/1 var(--sans);color:var(--tile-soft);background:none;border:1px solid var(--tile-line);border-radius:99px;padding:9px 14px;cursor:pointer}
+.strip button:hover{color:var(--tile-ink);border-color:#4a5069}
+.strip button[aria-pressed=true]{color:#11131c;background:#fff;border-color:#fff}
+textarea{flex:1;min-height:372px;width:100%;resize:none;border:0;background:none;color:var(--tile-ink);font:400 .875rem/1.6 var(--mono);padding:16px 20px;tab-size:2;white-space:pre;overflow:auto}
+textarea:focus-visible{outline-offset:-3px}
+.msg{min-height:46px;margin:0;padding:12px 20px;border-top:1px solid var(--tile-line);font:400 .8125rem/1.55 var(--mono);color:var(--tile-soft);overflow-wrap:anywhere;max-height:7.5em;overflow:auto}
+.msg.bad{color:#ff9aa4}
+.pic{display:flex;flex-direction:column;min-width:0}
+.stage{position:relative;flex:1;min-height:300px;touch-action:pan-y}
+.stage canvas,.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage svg{overflow:visible}
+.dot{display:block;fill:var(--tile);stroke:#fff;stroke-width:3;cursor:grab;touch-action:none}
+.dot:hover{fill:#fff}
+.dot:active{cursor:grabbing}
+.dot:focus{outline:none}
+.dot:focus-visible{fill:#28a8ff}
+.cap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:12px 16px 14px 20px;color:var(--tile-soft);font-size:.92rem;line-height:1.4}
+.cap p{margin:0}
+.cap button{flex:none}
+
+section{padding:76px 0 0}
+.libs{margin-top:26px;border-top:1px solid var(--line)}
+.lib{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) auto;gap:6px 36px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.lib h3{font-size:1.32rem;font-weight:700}
+.lib p{margin:0;max-width:42em}
+.lib code{display:inline-block;margin-top:10px;font:400 .86rem/1.5 var(--mono);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:5px 11px;max-width:100%;overflow-wrap:anywhere}
+.lib .go{display:flex;gap:18px;white-space:nowrap}
+.also{color:var(--soft);margin:22px 0 0;max-width:52em}
+.sub{color:var(--soft);margin:10px 0 0;max-width:44em}
+.demos{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}
+.demos a{display:block;color:inherit;text-decoration:none}
+.demos img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:12px;background:var(--tile)}
+.demos h3{font-size:1.06rem;font-weight:700;margin:14px 0 4px}
+.demos a:hover h3{text-decoration:underline;text-underline-offset:.18em}
+.demos p{margin:0;color:var(--soft);font-size:.96rem;line-height:1.45}
+.tag{font:400 .78rem/1 var(--mono);color:var(--soft);border:1px solid var(--line);border-radius:5px;padding:3px 6px;margin-left:8px;vertical-align:.12em;white-space:nowrap;font-stretch:100%}
+footer{margin-top:84px;border-top:1px solid var(--line);padding:26px 0 40px;display:flex;flex-wrap:wrap;gap:8px 26px;color:var(--soft)}
+footer span{margin-right:auto}
+@media (max-width:900px){
+  .intro{grid-template-columns:1fr;padding-top:20px}
+  .strip{grid-template-columns:1fr}
+  .stage{flex:none;min-height:0;aspect-ratio:4/3}
+  .code{order:0;border-right:0;border-top:1px solid var(--tile-line)}
+  #show{display:block}
+  .tabs.bare{display:flex}
+  textarea{display:none;flex:none;font-size:1rem}
+  .open textarea{display:block}
+  .msg{border-top:0}
+  .open .msg{border-top:1px solid var(--tile-line)}
+  .lib{grid-template-columns:1fr}
+  .demos{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .wrap{padding:0 18px}
+  .top nav{gap:16px}
+  .demos{grid-template-columns:1fr}
+  section{padding-top:58px}
+}
+@media (forced-colors:active){
+  .strip button[aria-pressed=true]{forced-color-adjust:none;background:Highlight;color:HighlightText}
+  .stage{forced-color-adjust:none;background:#11131c}
+}
+</style>
+<noscript><style>.tabs{display:none}</style></noscript>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <img src="icon.svg" alt="" width="36" height="36"><b>Manuel</b>
+  <nav aria-label="Links"><a href="https://github.com/manuel5975p">GitHub</a><a href="https://discord.gg/dK7FqBx7q8">Discord</a></nav>
+</header>
+
+<main>
+<div class="intro">
+  <h1>I write graphics libraries in C.</h1>
+  <p>I’m Manuel. My two main projects are <a href="https://github.com/manuel5975p/raygpu">RayGPU</a>, a graphics library in the style of raylib, and <a href="https://github.com/manuel5975p/WGVK">WGVK</a>, which puts the WebGPU API on top of Vulkan in a single C file.</p>
+</div>
+
+<div class="strip" id="strip">
+  <div class="pic">
+    <div class="stage" id="stage">
+      <canvas id="gpu" aria-hidden="true"></canvas>
+      <svg id="over" viewBox="0 0 400 300" role="group" aria-label="Five points joined into the letter M">
+        <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="62" y1="0" x2="338" y2="0"><stop offset="0" stop-color="#ff4d5e"/><stop offset=".25" stop-color="#ffb02e"/><stop offset=".5" stop-color="#2fd08a"/><stop offset=".75" stop-color="#28a8ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient></defs>
+        <g id="flat" fill="url(#g)"><path d="M62 248L131 52L200 248Z"/><path opacity=".42" d="M131 52L200 248L269 52Z"/><path d="M200 248L269 52L338 248Z"/></g>
+        <path id="pen" d="M62 248L131 52L200 248L269 52L338 248" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+        <g id="dots"><circle class="dot" cx="62" cy="248" r="9"/><circle class="dot" cx="131" cy="52" r="9"/><circle class="dot" cx="200" cy="248" r="9"/><circle class="dot" cx="269" cy="52" r="9"/><circle class="dot" cx="338" cy="248" r="9"/></g>
+      </svg>
+    </div>
+    <div class="cap"><p>Five points, read in order as a triangle strip.<span id="hint" hidden> Drag one.</span></p><button type="button" id="reset" hidden>Reset</button></div>
+  </div>
+  <div class="code">
+    <div class="tabs off" role="group" aria-label="Shader" id="tabs"><button type="button" id="show" aria-expanded="false" aria-controls="src">Show the code</button></div>
+    <textarea id="src" aria-label="WGSL shader source" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off" readonly>@fragment fn fs(c: Corner) -&gt; @location(0) vec4f {
+  // dim the middle triangle, so the M stands out
+  let light = select(1.0, 0.42, c.tri == 1);
+  return vec4f(c.color * light, 1);
+}
+
+@vertex fn vs(@builtin(vertex_index) i: u32) -&gt; Corner {
+  let color = array(
+    vec3f(1.00, 0.30, 0.37),
+    vec3f(1.00, 0.69, 0.18),
+    vec3f(0.18, 0.82, 0.54),
+    vec3f(0.16, 0.66, 1.00),
+    vec3f(0.48, 0.36, 1.00));
+  return Corner(strip.point[i], color[i], i);
+}
+
+struct Corner {
+  @builtin(position) pos: vec4f,
+  @location(0) color: vec3f,
+  @location(1) @interpolate(flat) tri: u32,
+}
+
+struct Strip {
+  point: array&lt;vec4f, 5&gt;,  // the five handles
+  time: f32,               // seconds
+}
+@group(0) @binding(0) var&lt;uniform&gt; strip: Strip;
+</textarea>
+    <p class="msg" id="msg" role="status"></p>
+  </div>
+</div>
+
+<section aria-labelledby="h-lib">
+  <h2 id="h-lib">Libraries</h2>
+  <div class="libs">
+    <article class="lib"><h3>RayGPU</h3>
+      <div><p>A small graphics library in C99, modelled on raylib. On the desktop it runs on Vulkan through WGVK, or on Metal, DirectX and OpenGL through Dawn. In the browser it uses WebGPU.</p></div>
+      <div class="go"><a href="rgdoc/" aria-label="RayGPU docs">Docs</a><a href="https://github.com/manuel5975p/raygpu" aria-label="RayGPU source code">Code</a></div></article>
+    <article class="lib"><h3>WGVK</h3>
+      <div><p>The WebGPU API on top of Vulkan 1.1, in C11. The core builds from one source file, and the CMake build adds WGSL shaders and windows.</p><code>gcc src/wgvk.c your_file.c -I include</code></div>
+      <div class="go"><a href="https://github.com/manuel5975p/WGVK" aria-label="WGVK source code">Code</a></div></article>
+    <article class="lib"><h3>Simple WGSL</h3>
+      <div><p>A shader compiler in C99. It reads WGSL, GLSL, MSL, PTX and <span class="nb">SPIR-V</span>, and writes <span class="nb">SPIR-V</span>, WGSL, GLSL, MSL and HLSL. WGVK’s CMake build uses it for WGSL.</p></div>
+      <div class="go"><a href="https://github.com/manuel5975p/simple_wgsl" aria-label="Simple WGSL source code">Code</a></div></article>
+    <article class="lib"><h3>SigilVG</h3>
+      <div><p>Draws SVG on the GPU, built on WGVK. It is one C header and a few shader files. Curves are worked out per pixel, so they stay sharp at any zoom.</p></div>
+      <div class="go"><a href="https://github.com/manuel5975p/SigilVG" aria-label="SigilVG source code">Code</a></div></article>
+  </div>
+  <p class="also">Also on GitHub: <a href="https://github.com/manuel5975p/pesto">PESTO</a>, a turbulent flow solver for CPUs and GPUs, <a href="https://github.com/manuel5975p/MooCode">MooCode</a>, a coding agent in C++23, and a <a href="https://github.com/manuel5975p/raylib-cmake-template">raylib and CMake starter project</a>.</p>
+  <p class="also">Stuck on WebGPU? Come to the <a href="https://discord.gg/dK7FqBx7q8">WebGPU Self-Help Group</a> on Discord.</p>
+</section>
+
+<section aria-labelledby="h-demo">
+  <h2 id="h-demo">Runs in your browser</h2>
+  <p class="sub">The ones marked WebGPU need a browser that supports it.</p>
+  <ul class="demos">
+    <li><a href="letter-from-the-sky/" aria-labelledby="t-letter" aria-describedby="d-letter"><img src="img/letter.webp" alt="A detailed snowflake against a dark blue sky" width="800" height="500" loading="lazy"><h3 id="t-letter">Letter from the sky</h3><p id="d-letter">Write a message, grow a snowflake from it, then read the message back from the flake’s shape.</p></a></li>
+    <li><a href="benchmark_cubes.html" aria-labelledby="t-cubes" aria-describedby="d-cubes"><img src="img/cubes.webp" alt="A rolling landscape made of small grey cubes" width="800" height="500" loading="lazy"><h3 id="t-cubes">Four million cubes <span class="tag">WebGPU</span></h3><p id="d-cubes">RayGPU’s instancing benchmark. Wants a real graphics card.</p></a></li>
+    <li><a href="zdfspacemodule/" aria-labelledby="t-spacemodul" aria-describedby="d-spacemodul"><img src="img/spacemodul.webp" alt="The brass and leather cockpit of a spaceship, with the Earth outside the window" width="800" height="500" loading="lazy"><h3 id="t-spacemodul">ZDF Spacemodul <span class="tag">German</span></h3><p id="d-spacemodul">Fly through the solar system in ZDF’s Flash adventure from 2005, running again without Flash. Shown with permission from ZDF and Powerflasher.</p></a></li>
+    <li><a href="compute.html" aria-labelledby="t-particles" aria-describedby="d-particles"><img src="img/particles.webp" alt="A swirl of pink, blue and white particles" width="800" height="500" loading="lazy"><h3 id="t-particles">Particles <span class="tag">WebGPU</span></h3><p id="d-particles">Moved by a compute shader, drawn with RayGPU.</p></a></li>
+    <li><a href="fir/" aria-labelledby="t-fir" aria-describedby="d-fir"><img src="img/fir.webp" alt="A filter’s impulse response drawn as sixteen stems" width="800" height="500" loading="lazy"><h3 id="t-fir">FIR Designer</h3><p id="d-fir">Shape a 16-tap filter by hand or from a spec, and export its integer coefficients.</p></a></li>
+    <li><a href="models_gpu_skinning.html" aria-labelledby="t-skinning" aria-describedby="d-skinning"><img src="img/skinning.webp" alt="A small rainbow-coloured character on a grid" width="800" height="500" loading="lazy"><h3 id="t-skinning">Skinned model <span class="tag">WebGPU</span></h3><p id="d-skinning">An animated character, with the bones applied on the GPU. T and G switch animation.</p></a></li>
+  </ul>
+</section>
+</main>
+
+<footer><span>Manuel</span><a href="https://github.com/manuel5975p">GitHub</a><a href="https://discord.gg/dK7FqBx7q8">Discord</a><a href="overloads.html">C++ overload slides</a></footer>
+</div>
+
+<script type="module">
+const $=id=>document.getElementById(id);
+const HOME=[[62,248],[131,52],[200,248],[269,52],[338,248]];
+let pts=HOME.map(p=>[...p]);
+
+/* ---- shaders the visitor can start from; the first one is the text in the page ---- */
+const src=$('src'), FIRST=src.defaultValue, REST=FIRST.slice(FIRST.indexOf('\n}\n')+3);
+const SHADERS={
+Colours:FIRST,
+Stripes:`@fragment fn fs(c: Corner) -> @location(0) vec4f {
+  let light = select(1.0, 0.42, c.tri == 1);
+  let wave = sin(c.pos.y * 0.22 - strip.time * 3.0);
+  let ink = smoothstep(-0.2, 0.2, wave);
+  return vec4f(c.color * light, 1) * ink;
+}
+`+REST,
+Halftone:`@fragment fn fs(c: Corner) -> @location(0) vec4f {
+  let light = select(1.0, 0.42, c.tri == 1);
+  let cell = fract(c.pos.xy / 14.0) - 0.5;
+  let beat = sin(strip.time * 2.0 + c.pos.x * 0.012);
+  let edge = length(cell) - 0.36 - 0.16 * beat;
+  let ink = 1.0 - smoothstep(-0.06, 0.06, edge);
+  return vec4f(c.color * light, 1) * ink;
+}
+`+REST};
+
+/* ---- points: always SVG, so dragging works with or without WebGPU ---- */
+const NS='http://www.w3.org/2000/svg', svg=$('over'), dots=[];
+const M=a=>'M'+a.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L');
+let draw=()=>{};
+function place(){
+  dots.forEach((d,i)=>{const [x,y]=pts[i];d.setAttribute('cx',x);d.setAttribute('cy',y);
+    d.setAttribute('aria-label','Point '+(i+1)+' of 5, '+Math.round(x)+' across, '+Math.round(y)+' down. Arrow keys move it.')});
+  $('pen').setAttribute('d',M(pts));
+  [...$('flat').children].forEach((t,i)=>t.setAttribute('d',M(pts.slice(i,i+3))+'Z'));
+  draw();
+}
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+function move(i,x,y){pts[i]=[clamp(x,10,390),clamp(y,10,290)];place()}
+$('dots').replaceChildren();
+HOME.forEach((_,i)=>{
+  const d=document.createElementNS(NS,'circle');
+  d.setAttribute('r',9);d.setAttribute('class','dot');d.setAttribute('tabindex',0);d.setAttribute('role','button');
+  d.setAttribute('aria-roledescription','movable point');
+  d.addEventListener('touchstart',e=>e.preventDefault(),{passive:false});
+  d.addEventListener('pointerdown',e=>{d.setPointerCapture(e.pointerId);e.preventDefault();d.focus({preventScroll:true})});
+  d.addEventListener('pointermove',e=>{
+    if(!d.hasPointerCapture(e.pointerId))return;
+    const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());move(i,p.x,p.y);
+  });
+  d.addEventListener('keydown',e=>{
+    const s={ArrowLeft:[-6,0],ArrowRight:[6,0],ArrowUp:[0,-6],ArrowDown:[0,6]}[e.key];
+    if(s||e.key===' '||e.key==='Enter')e.preventDefault();
+    if(s){move(i,pts[i][0]+s[0],pts[i][1]+s[1])}
+  });
+  $('dots').append(d);dots.push(d);
+});
+
+/* ---- WebGPU ---- */
+const msg=$('msg'), tabs=$('tabs'), show=$('show'), canvas=$('gpu');
+const say=(t,bad)=>{msg.textContent=t;msg.classList.toggle('bad',!!bad)};
+src.value=FIRST;
+$('hint').hidden=$('reset').hidden=false;
+const fit=()=>{src.style.height='';if(show.offsetParent&&!src.hidden)src.style.height=src.scrollHeight+'px'};
+show.onclick=()=>{const o=$('strip').classList.toggle('open');show.setAttribute('aria-expanded',o);show.textContent=o?'Hide the code':'Show the code';fit()};
+addEventListener('resize',fit);
+$('reset').onclick=()=>{pts=HOME.map(p=>[...p]);place();if(!src.readOnly)pick('Colours')};
+let pick=()=>{};
+place();
+
+async function start(){
+  const plain=()=>{tabs.classList.replace('off','bare');say('WebGPU is not available here, so the picture is plain SVG and the shader is only for reading.')};
+  if(!navigator.gpu)return plain();
+  const adapter=await navigator.gpu?.requestAdapter().catch(()=>null);
+  const device=await adapter?.requestDevice().catch(()=>null);
+  const ctx=device&&canvas.getContext('webgpu');
+  if(!ctx)return plain();
+  const format=navigator.gpu.getPreferredCanvasFormat();
+  ctx.configure({device,format,alphaMode:'premultiplied'});
+  const ubo=device.createBuffer({size:96,usage:GPUBufferUsage.UNIFORM|GPUBufferUsage.COPY_DST});
+  const layout=device.createBindGroupLayout({entries:[{binding:0,visibility:GPUShaderStage.VERTEX|GPUShaderStage.FRAGMENT,buffer:{minBindingSize:96}}]});
+  const group=device.createBindGroup({layout,entries:[{binding:0,resource:{buffer:ubo}}]});
+  const pl=device.createPipelineLayout({bindGroupLayouts:[layout]});
+  const still=matchMedia('(prefers-reduced-motion: reduce)');
+  let pipe=null, msaa=null, moving=false, seen=true, frame=0, lost=false, turn=0;
+
+  function render(){
+    frame=0;
+    if(!pipe||lost)return;
+    const r=canvas.getBoundingClientRect(), k=Math.min(devicePixelRatio||1,2);
+    const w=Math.max(1,Math.round(r.width*k)), h=Math.max(1,Math.round(r.height*k));
+    if(canvas.width!==w||canvas.height!==h||!msaa){
+      canvas.width=w;canvas.height=h;msaa?.destroy();
+      msaa=device.createTexture({size:[w,h],sampleCount:4,format,usage:GPUTextureUsage.RENDER_ATTACHMENT});
+    }
+    // same mapping as the SVG: fit 400×300 into the box, centred
+    const s=Math.min(r.width/400,r.height/300), ox=(r.width-400*s)/2, oy=(r.height-300*s)/2;
+    const u=new Float32Array(24);
+    pts.forEach(([x,y],i)=>u.set([(ox+x*s)/r.width*2-1,1-(oy+y*s)/r.height*2,0,1],i*4));
+    u[20]=performance.now()/1000;
+    device.queue.writeBuffer(ubo,0,u);
+    const enc=device.createCommandEncoder();
+    const pass=enc.beginRenderPass({colorAttachments:[{view:msaa.createView(),resolveTarget:ctx.getCurrentTexture().createView(),clearValue:[0,0,0,0],loadOp:'clear',storeOp:'discard'}]});
+    pass.setPipeline(pipe);pass.setBindGroup(0,group);pass.draw(5);pass.end();
+    device.queue.submit([enc.finish()]);
+    $('flat').style.display='none';
+    if(moving&&seen&&!still.matches)draw();
+  }
+  draw=()=>{if(!frame)frame=requestAnimationFrame(render)};
+
+  async function build(){
+    if(lost)return;
+    const mine=++turn, code=src.value;
+    const module=device.createShaderModule({code});
+    const bad=(await module.getCompilationInfo()).messages.find(m=>m.type==='error');
+    if(mine!==turn)return;
+    if(bad){say((bad.lineNum?'line '+bad.lineNum+': ':'')+bad.message.trim().split('\n')[0],true);return}
+    try{
+      const next=await device.createRenderPipelineAsync({layout:pl,vertex:{module},fragment:{module,targets:[{format}]},primitive:{topology:'triangle-strip'},multisample:{count:4}});
+      if(mine!==turn)return;
+      pipe=next;moving=/\.\s*time\b/.test(code.replace(/\/\/.*/g,''));say('Compiled. Running on your GPU.');draw();
+    }catch(e){if(mine===turn)say(e.message.split('\n')[0],true)}
+  }
+
+  const chips=[];
+  const mark=name=>chips.forEach(b=>b.setAttribute('aria-pressed',b.textContent===name));
+  pick=name=>{src.value=SHADERS[name];src.scrollTop=0;mark(name);fit();build()};
+  for(const name in SHADERS){const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>pick(name);chips.push(b);show.before(b)}
+  $('hint').textContent=' Drag one or edit the code.';tabs.classList.remove('off');mark('Colours');src.readOnly=false;
+  let wait;src.addEventListener('input',()=>{mark(null);clearTimeout(wait);wait=setTimeout(build,250)});
+  new ResizeObserver(()=>draw()).observe($('stage'));
+  new IntersectionObserver(([e])=>{seen=e.isIntersecting;if(seen)draw()}).observe($('stage'));
+  still.addEventListener('change',()=>draw());
+  device.lost.then(()=>{lost=true;turn++;canvas.style.display='none';chips.forEach(b=>b.remove());tabs.classList.add('bare');$('hint').textContent=' Drag one.';$('flat').style.display='';src.readOnly=true;say('The GPU stopped answering. Reload the page to try again.',true)});
+  await build();
+}
+start();
+</script>
+</body>
+</html>

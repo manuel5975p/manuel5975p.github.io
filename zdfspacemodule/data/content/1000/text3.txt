@@ -1,0 +1,24 @@
+<p class='headline'>Pluto
+
+
+</p>
+<p>
+<li>Durchmesser: 2390 Kilometer (die Erde ist fünfeinhalb mal größer)
+</li>
+<li>Der Planet besteht vermutlich zu 70 bis 80 Prozent aus Gestein. Die Oberfläche ist von einer Eisschicht aus Methan, Stickstoff und Wasser bedeckt. 
+</li>
+<li>Pluto hat vermutlich eine extrem dünne Atmosphäre, die hauptsächlich aus Stickstoff besteht. Sie existiert aber nur, wenn der Planet der Sonne näher kommt.
+</li>
+<li>Ein Pluto-Tag dauert über 153 Stunden.
+</li>
+<li>Der Pluto läuft als einziger Planet des Systems in einer exzentrischen Bahn um die Sonne. Dazu braucht er 247,7 Jahre.
+</li>
+<li>Mittlere Entfernung zur Sonne: 5,9 Milliarden Kilometer
+</li>
+<li>Temperatur auf der Oberfläche: -220 °C
+</li>
+<li>Monde: Charon ist der einzige Mond 
+</li>
+<li>Noch in diesem Jahrzehnt wollen Russen und Amerikaner eine Pluto-Sonde auf den Weg bringen. Sie wäre etwa 12 Jahre unterwegs.
+</li>
+</p>

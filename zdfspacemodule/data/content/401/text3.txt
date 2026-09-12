@@ -1,0 +1,16 @@
+<p class='headline'>Cape Canaveral
+
+
+</p>
+<p>
+<li>Das John F. Kennedy Space Center ist nicht das einzige Weltraumzentrum der NASA, aber das wichtigste. Alle bemannten und die meisten unbemannten Missionen sind von hier aus gestartet worden.
+</li>
+<li>Über 10.000 Menschen sind in Cape Canaveral beschäftigt.
+</li>
+<li>Besonders ins Auge sticht das Vehicle Assembly Building, eine 160 Meter hohe Montagehalle, die extra für die mächtige Saturn-V-Rakete gebaut wurde. Heute werden hier die Space Shuttles montiert.
+</li>
+<li>Das Center wurde im Juli 1962 gegründet. Aber schon ab 1949 wurden an dem Kap an der Ostküste Floridas Raketen getestet.
+</li>
+<li>Die Vorteile des Standortes: Die Starts gefährden keine dicht besiedelten Gegenden. Außerdem kann wegen des guten Wetters das ganze Jahr über gestartet werden.
+</li>
+</p>

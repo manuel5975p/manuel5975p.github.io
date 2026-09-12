@@ -1,0 +1,17 @@
+<engine>
+
+	<layout>
+		<pos x="0" y="60"/>
+		<size width="800" height="250"/>
+	</layout>
+
+	<debug>
+	</debug>
+	
+	<features>
+	</features>
+	
+	<camera>
+	</camera>
+		
+</engine>

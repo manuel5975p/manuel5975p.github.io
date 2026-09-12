@@ -1,0 +1,22 @@
+<p class='headline'>Phobos
+
+
+</p>
+<p>
+<li>Maße: 27 auf 22 auf 18 Kilometer
+</li>
+<li>Phobos ist nach einem der beiden Söhne des griechischen Kriegsgottes Ares (römischer Name: Mars) benannt.
+</li>
+<li>Mittlere Entfernung zu Mars: 9378 Kilometer.
+</li>
+<li>Ein Umlauf um den Mars dauert 7 Stunden und 39 Minuten
+</li>
+<li>Phobos besteht - wie Deimos - aus Karbon-reichem Gestein und Eis. Möglicherweise ist der Mond ein ehemaliger Asteroid.
+</li>
+<li>Optisch dominant ist der zehn Kilometer breite Stickney-Krater.
+</li>
+<li>Oberflächen-Temperatur: -112 °C bis -4 °C
+</li>
+<li>Die Anziehungskraft ist sehr gering. Ein 68-Kilo-Mensch würde nur 68 Gramm wiegen.
+</li>
+</p>

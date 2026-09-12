@@ -1,0 +1,14 @@
+<p class='headline'>Baikonur
+
+
+</p>
+<p>
+<li>Das größte Weltraumzentrum der Welt wurde 1955 gegründet. Damals war Kasachstan noch Teil der Sowjetunion.
+</li>
+<li>Das Zentrum erstreckt sich über eine Fläche von 6717 Quadratkilometern. 
+</li>
+<li>Bis heute werden von hier aus alle bemannten russischen Missionen geflogen. Die wichtigsten Startraketen sind die Proton und die Sojus.
+</li>
+<li>Um Wohnraum für die Mitarbeiter zu schaffen wurde bis 1966 in kürzester Zeit die Stadt Leninsk neben dem Komplex gebaut. 1995 wurde die Stadt in Baikonur umbenannt. 2002 hatte die Stadt etwa 70.000 Einwohner. In den 80er Jahren sollen es noch deutlich mehr gewesen sein.
+</li>
+</p>

@@ -1,0 +1,34 @@
+<config>
+	
+	<!--max 15 chars-->
+	<title>Io</title>
+	
+	<speaker lo="speaker/high/io.mp3" hi="speaker/high/io.mp3" />
+	
+	<images>
+		<img loc="images/fullScale/io.jpg" thumb="images/thumbs/io.jpg" popup="images/popups/io.jpg" width="768" height="512">Der Jupiter-Mond Io.</img>
+		<img loc="images/fullScale/vulkan.jpg" thumb="images/thumbs/vulkan.jpg" popup="images/popups/vulkan.jpg" width="334" height="256">Voyager-1-Bild: Vulkanausbruch auf Io.</img>
+		<img loc="images/fullScale/ebenen.jpg" thumb="images/thumbs/ebenen.jpg" popup="images/popups/ebenen.jpg" width="718" height="800">Nahaufnahme: Hohe Vulkane ragen aus den Ebenen empor.</img>
+		<img loc="images/fullScale/blauvulkan.jpg" thumb="images/thumbs/blauvulkan.jpg" popup="images/popups/blauvulkan.jpg" width="512" height="512">Io als Mondsichel. Zwei bläuliche Vulkanausbrüche sind im oberen Teil zu sehen.</img>
+		<img loc="images/fullScale/iovorjupiter.jpg" thumb="images/thumbs/iovorjupiter.jpg" popup="images/popups/iovorjupiter.jpg" width="260" height="256">Io vor dem mächtigen Jupiter.</img>
+	</images>	
+	
+	<videos>
+		<!--vid lo="" hi="" thumb="">des</vid-->
+	</videos>
+	
+	<dataScreen>
+		<html x="20" y="5" width="300" height="180" loc="text3.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="210" id="s_ornament"/>
+	</dataScreen>
+
+	<infoScreen>
+		<html x="20" y="5" width="300" height="180" loc="text1.txt"/>
+		<html x="140" y="255" width="150" height="100" loc="text2.txt"/>
+		<symbol x="75" y="25" id="s_ornament"/>
+		<symbol x="75" y="380" id="s_ornament"/>
+		<img rpc="gotoImage,this,1" x="22" y="260" width="110" height="82" loc="vulkan_1.jpg"/>
+	</infoScreen>
+
+</config>

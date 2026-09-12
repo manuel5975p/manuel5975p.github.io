@@ -1,0 +1,20 @@
+<p class='headline'>ISS
+
+
+</p>
+<p>
+<li>Wenn die Internationale Raumstation ISS fertig ist, wird sie etwa 100 Meter lang, 80 Meter breit und 500 Tonnen schwer sein. Sie soll dann bis zu sieben Raumfahrern gleichzeitig Platz bieten (1200 Kubikmeter).
+</li>
+<li>Die fertige Station wird sich aus 15 Modulen zusammensetzen, dazu gehören sechs Forschungslabors und zwei Wohneinheiten. Als erste Module wurden im Dezember 1998 Zarya (Russland) und Unity (USA) miteinander verbunden. 
+</li>
+<li>An der Station sind 16 Nationen beteiligt: Neben elf ESA-Ländern sind das Kanada, Japan, Brasilien, Russland und die USA. Federführend sind die USA.
+</li>
+<li>Das Forschungsspektrum ist sehr umfassend. Dazu gehören zum Beispiel medizinische und biologische Tests. Einige davon sollen mögliche bemannte Missionen zum Mars vorbereiten. Weitere Disziplinen sind die Erderkundung und die Materialforschung. 
+</li>
+<li>Der größte europäische Beitrag wird das acht Meter lange Labormodul Columbus sein. Es ist fertig. Wie viele andere Module wartet es derzeit auf die Wiederaufnahme der Shuttle-Flüge.
+</li>
+<li>Außerdem wird die ESA die Station ab 2005 mit dem Frachtschiff ATV (Automated Transfer Vehicle) anfliegen. Es kann neun Tonnen Last  befördern und - einmal angedockt - die ISS sogar in eine höhere Umlaufbahn bringen. Das ATV soll den russischen Progress-Frachter ersetzen. Startrakete ist die Ariane 5.
+</li>
+<li>Die erste Raumstation war 1971 die sowjetische Saljut 1. Die USA schickten 1973  das Skylab in den Orbit. 1986 starteten die Sowjets die ersten Module der Mir. Die Station verglühte erst 2001 kontrolliert in der Atmosphäre.
+</li>
+</p>

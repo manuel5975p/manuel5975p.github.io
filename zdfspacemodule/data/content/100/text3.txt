@@ -1,0 +1,32 @@
+<p class='headline'>Sonne
+
+
+</p>
+<p>
+<li>Durchmesser: 1,392 Millionen Kilometer (109mal größer als die Erde)
+</li>
+<li>Die "Oberfläche" der Sonne wird Photosphäre genannt. Sie ist nur etwa 400 Kilometer dick. Von ihr geht das Licht aus. Die Zahl der Sonnenflecken - das sind kühlere Punkte in der Photosphäre - ändert sich ständig. Etwa alle elf Jahre gibt es besonders viele. Ein Sonnenfleck kann über 10,000 Kilometer groß sein.
+</li>
+<li>Über der Photosphäre liegen die 10.000 Kilometer dicke Chromosphäre und schließlich die extrem heiße Korona. Letztere besteht aus einem hoch ionisiertem Plasma aus Protonen und Elektronen.
+</li>
+<li>Unter der Photosphäre liegen die Konvektionszone, die dicke Strahlungszone (zwei Drittel des Sonnendurchmessers) und der 280.000 Kilometer dicke Kern.
+</li>
+<li>Die Energie der Sonne entsteht durch die Verschmelzung von Wasserstoff- zu Heliumatomen (Kernfusion) in der Konvektionszone. Pro Sekunde verliert die Sonne dabei eine Masse von 4,5 Millionen Tonnen.
+</li>
+<li>Ein Sonnen-Tag dauert 25,38 Tage (609,12 Stunden).
+</li>
+<li>Die Temperatur in der Photosphäre beträgt 5500 °C, in der Chromosphäre 4200 °C  und in der Korona rund 100.000 °C. Im Sonneninnern ist es etwa 16 Millionen °C heiß.
+</li>
+<li>Die Lebensdauer der Sonne wird auf zehn Milliarden Jahre geschätzt. Davon ist etwa die Hälfte vorbei.
+</li>
+</p>
+
+<p class='subline'>
+
+Weitere Informationen:
+
+</p>
+<p>
+<li>Die <a href="asfunction:gotoContent,this,101">SOHO</a> Mission
+</li>
+</p>
